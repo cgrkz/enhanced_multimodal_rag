@@ -1,0 +1,71 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+Tsung-Yi Lin, Michael Maire, Serge Belongie, Lubomir Bourdev, Ross Girshick, James Hays, Pietro
+  Perona, Deva Ramanan, C. Lawrence Zitnick, and Piotr Doll´ar. Microsoft COCO: Common
+  Objects in Context, 2014. URL https://arxiv.org/abs/1405.0312. Version Number: 3.
+
+Haotian Liu, Chunyuan Li, Qingyang Wu, and Yong Jae Lee. Visual Instruction Tuning. 2023. doi:
+  10.48550/ARXIV.2304.08485. URL https://arxiv.org/abs/2304.08485. Publisher: arXiv
+  Version Number: 1.
+
+Lucas Beyer*, Andreas Steiner*, Andr´e Susano Pinto*, Alexander Kolesnikov*, Xiao Wang*,
+  Xiaohua Zhai*, Daniel Salz, Maxim Neumann, Ibrahim Alabdulmohsin, Michael Tschannen,
+  Jeremiah Harmsen, Daniel Keysers, Neil Houlsby, Xi Chen, Emanuele Bugliarello, Thomas
+   Unterthiner, Keran Rong, Matthias Minderer, Ioana Bica, Ivana Balazevic, Joan Puigcerver, Julian
+  Eisenschlos, Manoj Kumar, Matko Boˇsnjak, Matthias Bauer, Fangyu Liu, Adam Grycner, Alexey
+  Gritsenko, Paul Voigtlaender, Pinelopi Papalampidi, Olivier Henaff, Skanda Koppula, Xi Xiong,
+  Radu Soricut, Model release contributors and general support, Tris Warkentin, Kat Black, Luiz
+  Gustavo Martins, Glenn Cameron, Raj Gundluru, Manvinder Singh, Meg Risdal, Nilay Chauhan,
+  Nate Keating, Nesh Devanathan, Elisa Bandy, Joe Fernandez, Antonia Paterson, Jenny Brennan,
+  Tom Eccles, Pankil Botadra, Ben Bariach, Lav Rai, Minwoo Park, Dustin Luong, Daniel Vlasic,
+  Bo Wu, Wenming Ye, Divyashree Sreepathihalli, Kiranbir Sodhia, Alek Andreev, Armand Joulin,
+  Surya Bhupatiraju, Minh Giang, Joelle Barral, and Zoubin Ghahramani. PaliGemma, 2024. URL
+  https://www.kaggle.com/m/23393.
+
+Yubo Ma, Yuhang Zang, Liangyu Chen, Meiqi Chen, Yizhu Jiao, Xinze Li, Xinyuan Lu, Ziyu
+  Liu, Yan Ma, Xiaoyi Dong, Pan Zhang, Liangming Pan, Yu-Gang Jiang, Jiaqi Wang, Yixin Cao,
+  and Aixin Sun. Mmlongbench-doc: Benchmarking long-context document understanding with
+   visualizations, 2024. URL https://arxiv.org/abs/2407.01523.
+
+Minesh Mathew, Dimosthenis Karatzas, and C. V. Jawahar. DocVQA: A Dataset for VQA on
+  Document Images. 2020. doi: 10.48550/ARXIV.2007.00398. URL https://arxiv.org/abs/
+  2007.00398.
+
+Minesh Mathew, Viraj Bagal, Rub`en P´erez Tito, Dimosthenis Karatzas, Ernest Valveny, and C. V
+  Jawahar. InfographicVQA, 2021. URL https://arxiv.org/abs/2104.12756. Version Number:
+   2.
+
+Niklas Muennighoff, Nouamane Tazi, Lo¨ıc Magne, and Nils Reimers. MTEB: Massive Text Embed-
+  ding Benchmark, 2022. URL https://arxiv.org/abs/2210.07316. Version Number: 3.
+
+Nomic. Nomic Embed Vision: Expanding The Nomic Latent Space, June 2024. URL https:
+  //blog.nomic.ai/posts/nomic-embed-vision.
+
+Averi Nowak, Francesco Piccinno, and Yasemin Altun. Multimodal chart retrieval: A comparison
+  of text, table and image based approaches. In Kevin Duh, Helena Gomez, and Steven Bethard
+   (eds.), Proceedings of the 2024 Conference of the North American Chapter of the Association
+   for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), pp.
+  5488–5505, Mexico City, Mexico, June 2024. Association for Computational Linguistics. doi:
+  10.18653/v1/2024.naacl-long.307. URL https://aclanthology.org/2024.naacl-long.307.
+
+Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal,
+  Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, and Ilya Sutskever.
+  Learning Transferable Visual Models From Natural Language Supervision. 2021. doi: 10.48550/
+  ARXIV.2103.00020. URL https://arxiv.org/abs/2103.00020.  Publisher: arXiv Version
+  Number: 1.
+
+Nils Reimers and Iryna Gurevych. Sentence-BERT: Sentence Embeddings using Siamese BERT-
+  Networks, 2019. URL https://arxiv.org/abs/1908.10084. Version Number: 1.
+
+Stephen E. Robertson, Steve Walker, Susan Jones, Micheline Hancock-Beaulieu, and Mike Gatford.
+  Okapi at TREC-3. In Donna K. Harman (ed.), Proceedings of The Third Text REtrieval Conference,
+  TREC 1994, Gaithersburg, Maryland, USA, November 2-4, 1994, volume 500-225 of NIST Special
+  Publication, pp. 109–126. National Institute of Standards and Technology (NIST), 1994. URL
+  http://trec.nist.gov/pubs/trec3/papers/city.ps.gz.
+
+
+                                       14

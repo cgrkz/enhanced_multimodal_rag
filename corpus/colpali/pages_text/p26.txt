@@ -1,0 +1,21 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+                                              Shift
+
+
+   Query:   Selon  le  graphique, Query: Quelle partie de la pro- Query:  Quels  sont  les pays
+    quelle est la capacit´e d’import et duction p´etroli`ere du Kazakhstan ayant  la plus grande part des
+     la consommation r´eelle de carbu- provient de champs en mer ?      d´ecouvertes cumul´ees de p´etrole
+    rants SAF (biocarburants durables                                    brut en 2020 (en milliers de barils,
+    pour l’aviation) pr´evues en 2050                                 hors d´ecouvertes cumul´ees) ?
+    ?
+
+
+
+
+
+                                       26

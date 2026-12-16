@@ -1,0 +1,53 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+average per-page latencies for each indexing operation on 1000 randomly chosen documents across
+all splits of the ViDoRe benchmark test set. A batch size of 8 was used for the BGE-M3 model used
+with Unstructured, and a batch size of 4 was used for SigLIP and ColPali.
+
+                                             Latency (s)
+                 Indexing operation
+                                    Unstructured  SigLIP   ColPali
+                 Layout detection           0.81      NA    NA
+            OCR                     2.67      NA    NA
+                  Captioning                3.71      NA    NA
+                 Page encoding             0.03         0.12      0.39
+                    Total                     7.22         0.12      0.39
+
+Table 5: Page-level latencies for document indexing using various retrieval systems. SigLIP and
+ColPali are much faster than Unstructured because they don’t require the layout detection, OCR,
+and captioning operations.
+
+
+B.5  CAPTIONING
+
+Examples of captions generated for visually rich document chunks with Claude-3 Sonnet are shown
+in Figure 5 and Figure 4. The prompt used for generating the description is the following:
+
+
+   You are an assistant specialized in document analysis. Given a table or a figure, you have to provide a
+     detailed summary of the content in maximum 3000 characters. Your summary should be qualitative and
+    not quantitative. Here is the table/figure to analyze: {image}. Answer ONLY with the caption of the
+     table/figure.
+
+
+
+
+
+Figure 4: Example from the “Energy” test set.
+Caption: The image depicts the hourly energy generation profile, illustrating the contributions of
+various energy sources over 24 hours. The data is presented as a stacked bar chart, with the x-axis
+representing the hours of the day from 1 to 2, and the y-axis showing the average hourly generation
+in MW. The bars are segmented into different colors, each representing a distinct energy source:
+nuclear, bio, geothermal, solar, wind, hydro, natural gas, and other imports. The chart provides
+insights into the temporal variations in energy generation across different sources, highlighting the
+interplay between baseload and intermittent sources throughout the day.
+
+
+
+
+
+                                       19

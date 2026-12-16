@@ -1,0 +1,109 @@
+9-6
+Figure 9-9. Stabilizer trim setting in ANU units.
+Stabilizer Trim Setting—Units Airplane Nose Up
+6
+8
+10
+12
+14
+16
+18
+20
+22
+24
+26
+28
+30
+32
+ 
+8
+73/4
+71/2
+7
+63/4
+61/4
+53/4
+51/2
+5
+41/2
+4
+31/2
+3
+21/2
+Flaps (all)
+CG
+Figure 9-10. Determining the distance from CG to the LEMAC.
+Distance CG to LEMAC = Datum to CG – Datum to LEMAC
+= 10.7 inches
+= 635.7 – 625
+Figure 9-11. Determining the location of CG in percent MAC.
+(                    )
+CG in % MAC =                                               × 100
+Distance CG to LEMAC
+MAC
+(       )
+=                    × 100
+10.7
+134.0
+= 8.0 % MAC
+Figure 9-12. Determining the location of CG in inches before cargo 
+is removed.
+(            )
+CG (inches aft of LEMAC) =                               × MAC
+CG in % MAC
+100
+(       )
+=                    × 141.5
+22.5
+100
+= 31.84 inches
+Determining the Correct Stabilizer Trim Setting
+It is important before takeoff to set the stabilizer trim for the 
+existing CG location. There are two ways the stabilizer trim 
+setting systems may be calibrated: in percent MAC and in 
+units airplane nose up (ANU). 
+If the stabilizer trim is calibrated in percent MAC, determine 
+the CG location in percent MAC as has just been described, 
+then set the stabilizer trim on the percentage figure thus 
+determined.  Some aircraft give the stabilizer trim setting in 
+units of ANU that correspond with the location of the CG 
+in percent MAC. When preparing for takeoff in an aircraft 
+equipped with this system, first determine the CG in percent 
+MAC in the way described above, then refer to the stabilizer 
+trim setting chart on the takeoff performance page of the 
+pertinent AFM. Figure 9-9 is an excerpt from the AFM chart 
+on the takeoff performance of a Boeing 737.
+Consider an airplane with these specifications
+CG location................................................ station 635.7
+LEMAC......................................................... station 625
+MAC...................................................................134.0 in
+1.	
+Determine the distance from the CG to the LEMAC 
+by using the formula in Figure 9-10.
+2.	
+Determine the location of the CG in percent MAC by 
+using the formula found in Figure 9-11.
+Refer to Figure 9-9 for all flap settings and a CG located 
+at 8 percent MAC; the stabilizer setting is 73⁄4 units ANU.
+Determining CG Changes Caused by 
+Modifying the Cargo
+Since large aircraft can carry substantial cargo, adding, 
+subtracting, or moving any of the cargo from one hold to 
+another can cause large shifts in the CG. 
+Effects of Loading or Offloading Cargo
+Both the weight and CG of an aircraft are changed when 
+cargo is loaded or offloaded. In the following example, the 
+new weight and CG are calculated after 2,500 pounds of 
+cargo is offloaded from the forward cargo hold
+Aircraft specifications are
+Loaded weight..................................................90,000 lb
+Loaded CG........................................ 22.5 percent MAC
+Weight change....................................................2,500 lb
+Forward cargo hold centroid...................... station 352.1
+MAC...................................................................141.5 in
+LEMAC.................................................... station 549.13
+1.	
+Determine the CG location in inches from the 
+datum before the cargo is removed. Do this by first
+determining the distance of the CG aft of the LEMAC. 
+[Figure 9-12]

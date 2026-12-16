@@ -1,0 +1,72 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+To validate compliance with practical industrial requirements (section 2), we also consider query
+latencies (R2) and indexing throughputs (R3).
+
+
+3.2  ASSESSING CURRENT SYSTEMS
+
+Unstructured. We evaluate retrieval systems representative of those found in standard industrial
+RAG pipelines. As is common practice, we rely on the Unstructured4 off-the-shelf tool in the
+highest resolution settings to construct high-quality text chunks from PDF documents. Unstructured
+orchestrates the document parsing pipeline, relying on deep learning vision models to detect titles and
+document layouts (Ge et al., 2021), OCR engines (Smith, 2007) to extract text in non-native PDFs,
+specialized methods or models to detect and reconstruct tables, and implements a chunking strategy
+(by-title) that leverages the detected document structure to preserve section boundaries when
+concatenating texts. As is common practice, in our simplest Unstructured configuration (text-only),
+only textual elements are kept and figures, images, and tables are considered noisy information and
+are filtered out.
+
+Unstructured + X. While Unstructured is a strong baseline by itself, we further augment
+Unstructured’s output by integrating the visual elements. In (+ OCR), tables, charts, and im-
+ages are run through an OCR engine, processed by Unstructured, and chunked independently. In
+(+ Captioning), we set up a fully-fledged captioning strategy (Zhao et al., 2023), in which we feed
+visual elements to a strong proprietary Vision Language Model (Claude-3 Sonnet (Anthropic, 2024))
+to obtain highly detailed textual descriptions of the elements. Both strategies aim to integrate visual
+elements in the retrieval pipeline but incur significant latency and resource costs (subsection 5.2).
+
+Embedding Model. To embed textual chunks, we evaluate Okapi BM25, the de facto standard sparse
+statistical retrieval method, and the dense encoder of BGE-M3 (Chen et al., 2024), a multilingual
+neural method with SOTA performance in its size category. Chunks are embedded and scored
+independently, and page-level scores are obtained by max-pooling over the page’s chunk scores.5
+
+Contrastive VLMs. We also evaluate the strongest available vision-language embedding models;
+Jina CLIP (Koukounas et al., 2024), Nomic Embed Vision (Nomic, 2024), and SigLIP-So400m/14
+(Alabdulmohsin et al., 2023).
+
+Results. From a performance perspective, best results are obtained by combining the Unstructured
+parser with visual information, either from captioning strategies or by running OCR on the visual
+elements (Table 2). Little difference is seen between BM25 and BGE-M3 embeddings highlighting
+the visual information bottleneck. Contrastive VLMs lag behind. Beyond retrieval performance (R1),
+the indexing latencies (R2) reported in Figure 2 illustrate that PDF parsing pipelines can be very
+lengthy, especially when incorporating OCR or captioning strategies. Querying latencies at runtime
+(R3) are very good for all evaluated systems (≤22 ms on a NVIDIA L4) due to fast query encoding
+and cosine similarity matching.
+
+
+       PDF Parser
+             (7.22s)                                                          Layout Detection
+                Siglip                                             OCR
+             (0.12s)                                                             Captioning
+              ColPali                                                      Page Encoding
+             (0.39s)
+                0     1     2     3     4     5     6     7
+                                       Latency (s)
+
+Figure 2: Offline document indexing with ColPali is much simpler and faster compared to standard
+retrieval methods. The PDF Parser results are obtained following the Unstructured settings with
+BGE-M3 detailed in subsection 3.2. All indexing speeds are averaged per-page latencies. More
+details in subsection B.4
+                                                                               .
+
+
+   4www.unstructured.io
+   5We empirically validated the max-pooling strategy over sub-page chunks to be more effective than concate-
+nating all page chunks before embedding pagewise.
+
+
+                                       5

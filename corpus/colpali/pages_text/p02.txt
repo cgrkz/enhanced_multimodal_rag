@@ -1,0 +1,49 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+Figure 1: ColPali simplifies document retrieval w.r.t. standard retrieval methods while achieving
+stronger performances with better latencies. Latencies and results are detailed in section 5 and
+subsection B.4.
+
+
+
+queries often necessitate both textual and visual understanding for accurate document matching. We
+highlight the shortcomings of current text-centric systems in these settings.1
+
+Contribution 2: ColPali. We propose a novel concept and model architecture based on Vision
+Language Models (VLMs) to efficiently index documents purely from their visual features, allowing
+for subsequent fast query matching with late interaction mechanisms (Khattab & Zaharia, 2020).
+Our method, ColPali, significantly outperforms all other retrieval systems on ViDoRe while being
+fast and end-to-end trainable. These results demonstrate the potential and the many benefits of this
+novel Retrieval in Vision Space concept, which could significantly alter the way document retrieval is
+approached in the industry moving forward. We release all resources at https://hf.co/vidore.
+
+
+2  PROBLEM FORMULATION & RELATED WORK
+
+
+Problem Setting. In our setting, a retrieval system scores how relevant a document d from corpus
+D is with respect to a query q. Computing the similarity score s(q, d) ∈R for each of the |D|
+documents in the corpus creates a ranking we can use to extract the most relevant documents. In
+this work, we focus on page-level retrieval: given a query, is the correct document page retrieved
+by the system? For coherence with existing literature, we further use the term document to refer to
+individual pages, i.e. the atomic retrieved elements in our setting. As we focus on practical industrial
+retrieval applications (RAG, search engines) with potentially large corpora sizes, latency constraints
+are imposed on scoring systems. Most current retrieval systems can be decomposed into (1) an offline
+indexation phase in which a document index is built and (2) an online querying phase in which a
+query is matched to documents from the index and where low latency is vital to the user experience.
+
+Under these industrial constraints, we identify three main properties an efficient document retrieval
+systems should exhibit: (R1) strong retrieval performance, as measured by standard retrieval
+metrics; (R2) fast online querying, measured through average latencies; (R3) high throughput
+corpus indexation, ie. the number of pages that can be embedded in a given timeframe.
+
+
+   1The ViDoRe benchmark leaderboard is hosted publicly at https://huggingface.co/spaces/vidore/
+vidore-leaderboard to encourage further developments.
+
+
+                                       2

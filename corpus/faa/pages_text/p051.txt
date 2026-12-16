@@ -1,0 +1,52 @@
+5-3
+Item
+Weight (3,100 lb max.)
+Arm (in)
+Moment (lb-in)
+CG (inches from datum)
+67,651.4
++43.54
+Airplane
+Front seats
+Rear seats
+Fuel (88 gal usable)
+Baggage A (100 max.)
+Baggage B (60 max.)
+1,874
+  
+36.1
+  
+37.0
+  
+74.0
+  
+46.6
+  
+97.0
+  
+116.0
+300
+175
+528
+100
+50
+3,027
+ 
+11,100.0 
+ 
+12,950.0 
+ 
+ 
+ 
+24,604.8 
+ 
+9,700.0 
+ 
+5,800.0 
+ 
+131,806.2 
+x
+=
+Figure 5-3. Loading schedule chart derived from loading problem.
+* Indicates total weight/arm for all subcomponents
+Figure 5-4. Typical equipment list.

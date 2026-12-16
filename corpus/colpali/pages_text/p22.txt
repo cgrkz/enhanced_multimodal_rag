@@ -1,0 +1,46 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+Figure 6: Similarity of the image patches w.r.t. the underlined token in the user query. This example
+is from the Shift test set.
+
+
+D  MORE SIMILARITY MAPS
+
+In Figure 6, ColPali assigns a high similarity to all patches with the word “Kazakhstan” when given
+the token < Kazakhstan>. Moreover, our model seems to exhibit world knowledge capabilities as
+the patch around the word ”Kashagan”—an offshore oil field in Kazakhstan—also shows a high
+similarity score.
+
+It is also interesting to highlight that both this similarity map and the one displayed in Figure 3 (right)
+showcase a few white patches with high similarity scores. This behavior might first seem surprising
+as the white patches should not carry a meaningful signal from the original images. We believe the
+vectors associated with these patches share a similar role with the ViT registers (Darcet et al., 2023),
+i.e. these patches were repurposed for internal computations and stored the global information from
+the whole image.
+
+
+E  MODEL GLOSSARY
+
+SIGLIP
+
+SigLIP (Sigmoid Loss for Language Image Pre-Training) builds upon CLIP (Contrastive Language-
+Image Pretraining)—a foundational model that aligns images and text by maximizing the similarity
+between correct image-text pairs while minimizing it for incorrect ones, leveraging a contrastive loss
+(Zhai et al., 2023). Unlike CLIP (Radford et al., 2021), which applies the softmax function to the
+logits, SigLIP uses the sigmoid activation function. This innovation eliminates the need for a global
+view of all pairwise similarities between images and texts within a batch, enabling more flexible batch
+size scaling (up to 1M items per batch, with an effective optimal batch size of 32k). This approach
+allows SigLIP to achieve state-of-the-art performance in zero-shot image classification tasks.
+
+
+PALIGEMMA
+
+PaliGemma is a 3B-parameter vision-language model. It integrates the SigLIP vision encoder with a
+Gemma-2B language decoder, connected via a multimodal linear projection layer (Lucas Beyer* et al.,
+
+
+                                       22

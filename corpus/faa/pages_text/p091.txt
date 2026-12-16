@@ -1,0 +1,139 @@
+9-19
+Figure 9-53. Shifting cargo from one section to another.
+  CG = Weight shifted x Distance shifted
+Total weight
+Figure 9-52. Flight manifest of a Beech 1900 in the cargo configuration.
+Item
+Weight
+Arm
+Moment/100
+CG
+25,934
+675
+1,020
+1,283
+1,890
+2,070
+2,250
+810
+7,520
+43,452
+296.2
+BOW
+Cargo section A
+Cargo section B
+Cargo section C
+Cargo section D
+Cargo section E
+Cargo section F
+Cargo section G
+Cargo section H
+Cargo section I
+Cargo section J
+Cargo section K
+Fuel jet A at +15 °C
+ gallons 370
+9,005
+300
+400
+450
+600
+600
+600
+200
+2,516
+14,671
+225.0
+255.0
+285.0
+315.0
+345.0
+375.0
+405.0
+435.0
+465.0
+499.5
+533.0
+Figure 9-54. Determining the new CG by dividing the new moment 
+index by the new total weight, multiplied by the reduction factor.
+  CG =                                     x Reduction factor
+Total moment index
+Total weight
+Figure 9-55. Determining the zero fuel weight.
+Item
+Weight (lb)
+Moment
+CG
+Basic empty weight
+Crew
+Passengers & baggage
+Zero fuel weight
+9,005
+340
+3,950
+13,295
+25,934
+439
+13,221
+39,594
+Figure 9-56. Determining the takeoff weight and CG.
+Item
+Weight (lb)
+Moment
+CG
+Zero fuel weight
+Takeoff fuel 320 gal
+Ramp load−fuel for 
+start & taxi
+340 − 20 = 320 gal
+Takeoff weight
+13,295
+2,176
+15,471
+39,594
+6,512
+46,106
+298.0
+Figure 9-57. Determining the landing weight and CG.
+Item
+Weight (lb)
+Moment
+CG
+Zero fuel weight
+Fuel at landing 100 gal
+Landing weight
+13,295
+680
+13,975
+39,594
+1,977
+41,571
+297.5
+Take these steps to determine which limit, if any, is exceeded:
+1.	
+Determine the zero fuel weight, which is the weight 
+of the aircraft with all of the useful load except the 
+fuel onboard. [Figure 9-55]
+	
+The zero fuel weight of 13,295 pounds is less than 
+the maximum of 14,000 pounds, so this parameter is 
+acceptable.
+2.	
+Determine the takeoff weight and CG. The takeoff 
+weight is the zero fuel weight plus the weight of the 
+ramp load of fuel, minus the weight of the fuel used 
+for start and taxi. The takeoff CG is the moment/100 
+divided by the weight, and then the result multiplied 
+by 100. The takeoff weight of 15,471 pounds is below 
+the maximum takeoff weight of 16,600 pounds, and a 
+check of the weight and balance diagram shows that the 
+CG at station 298.0 is also within limits. [Figure 9-56]
+3.	
+Determine the landing weight and CG. This is the zero fuel 
+weight plus the weight of fuel at landing. [Figure 9-57]
+	
+The landing weight of 13,975 pounds is less than the 
+maximum landing weight of 14,000 to 16,000 pounds. 
+According to the weight and balance diagram, the 
+landing CG at station 297.5 is also within limits.
+ 

@@ -1,0 +1,71 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+embedding per image patch token, and at inference compute all interactions between text tokens
+and image patches, resulting in a step-change improvement in performance compared to BiPali.
+Results in Table 2 show that our ColPali model also largely outperforms the strong baselines based on
+Unstructured and captioning, as well as all evaluated text-image embedding models. The difference
+is particularly stark on the more visually complex benchmark tasks, such as InfographicVQA,
+ArxivQA, and TabFQuAD, respectively representing infographics, figures, and tables. However,
+text-centric documents are also better retrieved by the ColPali models across all evaluated domains
+and languages, making our approach the overall best-performing document-retrieval model.
+
+Negative Results. For extensiveness, we also train ColSigLIP, a late interaction variant of the
+BiSigLIP model but obtain abysmal performances. We attribute this to the large gaps w.r.t. SigLIP’s
+pre-training, in which only a pooled latent representation is used in the contrastive loss, which
+does not optimize the representations of individual patch and token embeddings. Similarly, we
+train a BiSigLIPP aliGemma variant, in which we retrieve the image representations from the SigLIP
+model that has been further updated by PaliGemma fine-tuning, and use the text representations
+from PaliGemma’s text model. After fine-tuning on our dataset, performance is severely inferior to
+SigLIPV anilla which simply encodes with SigLIP’s original text and vision components. This indi-
+cates a logical misalignment between SigLIP embeddings, and Gemma embeddings after PaliGemma
+training. We detail these results in subsection C.1.
+
+
+5.2  LATENCIES & MEMORY FOOTPRINT
+
+Online Querying.  (R2) Logically, querying latencies differ between ColPali and a BGE-M3
+embedding model. For BGE, encoding takes about 22 ms for 15 tokens, while encoding a query
+with ColPali’s language model takes about 30 ms12. For smaller corpus sizes, computing the late
+interaction operation induces marginally small overheads (≈1 ms per 1000 pages in the corpus),
+and the cosine similarity computation between bi-encoder vectors is even faster. Optimized late
+interaction engines (Santhanam et al., 2022; Lee et al., 2023) enable to easily scale corpus sizes to
+millions of documents with reduced latency degradations.
+
+Offline Indexing. (R3) Standard retrieval methods using bi-encoders represent each chunk as a single
+vector embedding, which is easy to store and fast to compute. However, processing a PDF to get
+the different chunks is the most time-consuming part (layout detection, OCR, chunking), and using
+captioning to handle multimodal data will only exacerbate this already lengthy process. On the other
+hand, ColPali directly encodes pages from their image representation. Although the model is larger
+than standard retrieval encoders, skipping the preprocessing allows large speedups at indexing13
+(Figure 2). As pages are embedded end-to-end in single forward pass, the VRAM usage depends
+exclusively on the sequence length (number of patches per image) which is fixed as well, enabling
+efficient batching strategies to fully leverage hardware acceleration. ColPali also benefits from most
+LLM efficiency improvements introduced in the ecosystem such as Flash Attention (Dao, 2023).
+
+Storage Footprint. Our method requires storing a vector per image patch, along with 6 extra text
+tokens “Describe the image” concatenated to image patches. We project each PaliGemma vector to a
+lower dimensional space (D = 128) to maximize efficiency, leading to a memory footprint of 257.5
+KB per page (subsection B.3). Importantly, the memory footprint of the naive ColBERT indexing
+strategy can be drastically improved through compression and clustering mechanisms (Santhanam
+et al., 2022; Clavi´e et al., 2024).
+
+Token pooling. Token pooling (Clavi´e et al., 2024) is a CRUDE-compliant method (document
+addition/deletion-friendly) that aims amountto reduce the amount of multi-vector embeddings. For
+ColPali, many image patches share redundant information, e.g. white background patches. By pooling
+these patches together, we can reduce the amount of embeddings while retaining most information.
+Retrieval performance with hierarchical mean token pooling on image embeddings is shown in
+Figure 3 (left). With a pool factor of 3, the total number of vectors is reduced by 66.7% while 97.8%
+of the original performance is maintained. We note that the Shift dataset—composed of the most
+text-dense documents—is a clear outlier, showcasing more information dense documents contain less
+redundant patches and may be prone to worse performance degradation with such pooling techniques.
+
+  12Computed for a batch size of 1 (online), and averaged over 1000 queries. See subsection B.4
+  13Measures a NVIDIA L4 GPU, averaged on 100 pages, with a batch size of 4 pages for ColPali and 8 text
+chunks for Bi-Encoders. On average, a page is divided into 2.1 chunks. See subsection B.4.
+
+
+                                       8

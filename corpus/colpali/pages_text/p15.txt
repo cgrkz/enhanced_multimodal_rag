@@ -1,0 +1,70 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+Keshav Santhanam, Omar Khattab, Christopher Potts, and Matei Zaharia. PLAID: An Efficient
+  Engine for Late Interaction Retrieval, 2022. URL https://arxiv.org/abs/2205.09707. Version
+  Number: 1.
+
+R. Smith. An Overview of the Tesseract OCR Engine.  In Ninth International Conference on
+  Document Analysis and Recognition (ICDAR 2007) Vol 2, pp. 629–633, Curitiba, Parana, Brazil,
+  September 2007. IEEE. ISBN 978-0-7695-2822-9. doi: 10.1109/ICDAR.2007.4376991. URL
+  http://ieeexplore.ieee.org/document/4376991/. ISSN: 1520-5363.
+
+Karen Sparck Jones. A STATISTICAL INTERPRETATION OF TERM SPECIFICITY AND ITS
+  APPLICATION IN RETRIEVAL. Journal of Documentation, 28(1):11–21, January 1972. ISSN
+  0022-0418. doi: 10.1108/eb026526. URL https://www.emerald.com/insight/content/doi/
+  10.1108/eb026526/full/html.
+
+Zineng Tang, Ziyi Yang, Guoxin Wang, Yuwei Fang, Yang Liu, Chenguang Zhu, Michael Zeng, Cha
+  Zhang, and Mohit Bansal. Unifying Vision, Text, and Layout for Universal Document Processing,
+  2022. URL https://arxiv.org/abs/2212.02623. Version Number: 3.
+
+Nandan Thakur, Nils Reimers, Andreas R¨uckl´e, Abhishek Srivastava, and Iryna Gurevych. BEIR: A
+  Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models, 2021. URL
+  https://arxiv.org/abs/2104.08663. Version Number: 4.
+
+Ashish V. Thapliyal, Jordi Pont-Tuset, Xi Chen, and Radu Soricut. Crossmodal-3600: A Massively
+  Multilingual Multimodal Evaluation Dataset, 2022. URL https://arxiv.org/abs/2205.12522.
+  Version Number: 2.
+
+Liang Wang, Nan Yang, Xiaolong Huang, Binxing Jiao, Linjun Yang, Daxin Jiang, Rangan Majumder,
+  and Furu Wei. Text Embeddings by Weakly-Supervised Contrastive Pre-training, 2022. URL
+  https://arxiv.org/abs/2212.03533. Version Number: 2.
+
+Liang Wang, Nan Yang, Xiaolong Huang, Linjun Yang, Rangan Majumder, and Furu Wei. Improving
+   text embeddings with large language models, 2024a. URL https://arxiv.org/abs/2401.
+  00368.
+
+Peng Wang, Shuai Bai, Sinan Tan, Shijie Wang, Zhihao Fan, Jinze Bai, Keqin Chen, Xuejing Liu,
+   Jialin Wang, Wenbin Ge, Yang Fan, Kai Dang, Mengfei Du, Xuancheng Ren, Rui Men, Dayiheng
+  Liu, Chang Zhou, Jingren Zhou, and Junyang Lin. Qwen2-vl: Enhancing vision-language model’s
+  perception of the world at any resolution, 2024b. URL https://arxiv.org/abs/2409.12191.
+
+Wenhui Wang, Furu Wei, Li Dong, Hangbo Bao, Nan Yang, and Ming Zhou. MiniLM: Deep
+  Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers, April
+  2020. URL http://arxiv.org/abs/2002.10957. arXiv:2002.10957 [cs].
+
+Lewei Yao, Runhui Huang, Lu Hou, Guansong Lu, Minzhe Niu, Hang Xu, Xiaodan Liang, Zhenguo
+   Li, Xin Jiang, and Chunjing Xu. FILIP: Fine-grained Interactive Language-Image Pre-Training,
+  2021. URL https://arxiv.org/abs/2111.07783. Version Number: 1.
+
+Xiang Yue, Yuansheng Ni, Kai Zhang, Tianyu Zheng, Ruoqi Liu, Ge Zhang, Samuel Stevens, Dongfu
+  Jiang, Weiming Ren, Yuxuan Sun, Cong Wei, Botao Yu, Ruibin Yuan, Renliang Sun, Ming Yin,
+  Boyuan Zheng, Zhenzhu Yang, Yibo Liu, Wenhao Huang, Huan Sun, Yu Su, and Wenhu Chen.
+ MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for
+  Expert AGI, 2023. URL https://arxiv.org/abs/2311.16502. Version Number: 3.
+
+Xiaohua Zhai, Basil Mustafa, Alexander Kolesnikov, and Lucas Beyer. Sigmoid Loss for Language
+  Image Pre-Training. 2023. doi: 10.48550/ARXIV.2303.15343. URL https://arxiv.org/abs/
+  2303.15343. Publisher: [object Object] Version Number: 4.
+
+Li Zhang, Shuo Zhang, and Krisztian Balog. Table2vec: Neural word and entity embeddings for
+   table population and retrieval. In Proceedings of the 42nd International ACM SIGIR Conference
+  on Research and Development in Information Retrieval, SIGIR ’19. ACM, July 2019.  doi:
+  10.1145/3331184.3331333. URL http://dx.doi.org/10.1145/3331184.3331333.
+
+
+                                       15

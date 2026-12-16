@@ -1,0 +1,45 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+2024). The model processes images by segmenting them into a fixed number of Vision Transformer
+(Dosovitskiy et al., 2020) tokens, which are prepended to an optional text prompt.
+
+A distinguishing feature of PaliGemma is its operation as a Prefix-Language Model (Prefix-LM).
+This design ensures full attention between image tokens and the user-provided input (prefix) while
+generating outputs auto-regressively (suffix). This architecture allows image tokens to access the
+task-specific query during processing, facilitating more effective task-dependent reasoning.
+
+PaliGemma was trained in four stages: unimodal pretraining with existing components, extended
+multimodal pretraining, short high-resolution pretraining, and task-specific fine-tuning.
+
+
+COLBERT
+
+ColBERT (Contextualized Late Interaction over BERT) is a retrieval model designed to balance speed
+and effectiveness in information retrieval tasks (Khattab & Zaharia, 2020). Traditional retrieval models
+are typically categorized based on their type of interaction: either processing queries and documents
+independently for efficiency (bi-encoders) or jointly to capture rich contextual relationships (cross-
+encoders). ColBERT combines the advantages of both approaches through a novel late interaction
+mechanism.
+
+Queries and documents are encoded separately using BERT, enabling offline pre-computation of
+document representations for scalability. Instead of pooling embeddings into a single vector, ColBERT
+retains token-level embeddings and employs a MaxSim operator to compute fine-grained similarity
+scores. For each query token, the model determines the maximum similarity with document tokens,
+summing these scores to compute relevance.
+
+This architecture preserves the contextual richness of deep language models while significantly
+improving computational efficiency. By delaying the interaction step, ColBERT supports vector
+similarity indexing, facilitating end-to-end retrieval from large collections without prohibitive costs.
+Empirical evaluations on passage search datasets demonstrate that ColBERT achieves competitive
+effectiveness compared to existing BERT-based models (Devlin et al., 2018), while executing queries
+orders of magnitude faster and with drastically reduced computational requirements.
+
+
+
+
+
+                                       23

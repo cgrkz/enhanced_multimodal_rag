@@ -1,0 +1,72 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+       Dataset Split     Split Size   Language    Domain
+
+     DocVQA        39,463      English        Scanned documents from UCSF Industry
+      InfoVQA        10,074      English         Infographics scrapped from the web
+     TATDQA        13,251      English         High-quality financial reports
+      arXivQA        10,000      English          Scientific Scientific Figures from arXiv
+       Scrapped PDFs   45,940      English        Varied PDFs from 3885 distinct URL domains
+
+     TOTAL         118,695     English-only  Mixed
+
+            Table 3: Details on the different splits in the dataset used to train ColPali.
+
+
+B  IMPLEMENTATION DETAILS
+
+B.1  CODEBASE
+
+The codebase is written in PyTorch18 and leverages HuggingFace tooling for model implementations
+and trainers19.
+
+
+B.2  HYPERPARAMETERS
+
+Hyperparameters are tuned on a validation split composed of 2% of the training dataset. We find
+bi-encoder methods to be more sensible to learning rate variations than late interaction-based models
+and achieve the best performance for all models with a learning rate of 5e −5. We experiment with
+LoRA rank and α values and do not notice particular improvements past r = α = 32. Per-device
+batch sizes are kept small due to long sequence lengths that complicate scaling past b = 4. We
+simulate larger batch sizes with multi-GPU training and train with a total batch size b = 32 with no
+accumulation, for 1 epoch on our training set.
+
+
+B.3  EMBEDDING SIZE
+
+Minimizing storage footprint can be essential to industrial retrieval systems if databases contain
+millions of documents. With this criterion in view, we have compared the embedding sizes of the
+models in our study. As shown in Table 4, ColPali’s embedding size is an order of magnitude larger
+than BM25 and two orders of magnitude larger than BGE-M3. However, in practical scenarios,
+pooling multi-vector embeddings by centroid cluster, or quantizing embeddings to binary representa-
+tions 20 can reduce storage costs by two orders of magnitude (Santhanam et al., 2022) with minimal
+performance hits, and make storage costs competitive with other systems.
+
+                    Model            Embedding size (KB)
+                 BGE-M3                     8.60
+                 BM25 (dense emb.)            3.00
+                 BM25 (sparse emb.)        1.56 ± 0.51
+                         ColPali (float16)              257.5
+
+Table 4: Comparison of the embedding sizes for the DocVQA test set from ViDoRe w.r.t. different
+retrieval models. The mean ± std size is given for the sparse embeddings. In general multiple vectors
+(2-5) per page are used for BGE-M3 and BM25.
+
+
+B.4  LATENCY COMPUTATIONS
+
+To ensure comparison fairness, the latencies of the different retrieval systems shown in Figure 2 are
+measured on the same g2-standard-8 GCP VM with a NVIDIA L4 GPU. Document pages are
+embedded using the highest settings of Unstructured with captioning (see subsection 3.2). SigLIP
+and ColPali are both loaded with bfloat16 parameter dtypes. The reported times in Table 5 are the
+
+  18https://pytorch.org/
+  19https://huggingface.co
+  20https://blog.vespa.ai/scaling-colpali-to-billions/
+
+
+                                       18

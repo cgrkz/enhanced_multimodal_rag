@@ -1,0 +1,73 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+2.1  TEXTUAL RETRIEVAL METHODS
+
+Document Retrieval in Text Space.
+
+Statistical methods based on word frequency like TF-IDF (Sparck Jones, 1972) and BM25 (Robertson
+et al., 1994) are still widely used due to their simplicity and efficiency. More recently, neural
+embedding models based on fine-tuned large language models display state-of-the-art performance
+on a variety of text embedding tasks and top the retrieval leaderboards (Muennighoff et al., 2022).
+
+Neural Retrievers. In bi-encoder models (Reimers & Gurevych, 2019; Karpukhin et al., 2020;
+Wang et al., 2022), documents are independently mapped offline to a dense vector space. Queries are
+embedded online and matched to documents through a fast cosine distance computation. A slower,
+but slightly more performant alternative, cross-encoder systems (Wang et al., 2020; Cohere, 2024)
+concatenate query and document as a single input sequence and iteratively attribute matching scores
+to each possible combination. This enables full attention computation between query and document
+terms but comes at the cost of computational efficiency, as |D| encoding passes must be done online.
+
+Multi-Vector retrieval via late interaction. In the late interaction paradigm introduced by ColBERT
+(Khattab & Zaharia, 2020), an embedding is pre-computed and indexed per document token. At
+runtime, similarity can be computed with individual query token embeddings. The idea is to benefit
+from the rich interaction between individual query and document terms while taking advantage of the
+offline computation and fast query matching enabled by bi-encoders. See section E for more details.
+
+Retrieval Evaluation. Although benchmarks and leaderboards have been developed to evaluate
+text embedding models (Thakur et al., 2021; Muennighoff et al., 2022), much of the performance
+improvements in industrial use cases of embedding models stem from the prior data ingestion pipeline.
+While documents often rely on visual elements to more efficiently convey information to human
+readers, text-only systems barely tap into these visual cues. Other work has also independently
+studied table or chart retrieval systems through repurposed Question Answering datasets (Zhang
+et al., 2019; Nowak et al., 2024) but only assessing specialized methods for each task.
+
+To our knowledge, no benchmark evaluates document retrieval systems in practical settings; in an
+end-to-end manner, across several document types and topics, and by evaluating the use of both
+textual and visual document features.
+
+
+2.2  INTEGRATING VISUAL FEATURES
+
+Contrastive Vision Language Models. Mapping latent representations of textual content to corre-
+sponding representations of visual content has been done by aligning disjoint visual and text encoders
+through contrastive losses (Radford et al., 2021; Zhai et al., 2023). While some OCR capabilities
+exist in these models, the visual component is often not optimized for text understanding.
+
+The Fine-grained Interactive Language-Image Pre-training (Yao et al., 2021) framework extends
+the late interaction mechanism to cross-modal Vision Language Models, relying on max similarity
+operations between text tokens and image patches.
+
+Visually Rich Document Understanding. To go beyond text, some document-focused models
+jointly encode text tokens alongside visual or document layout features (Appalaraju et al., 2021; Kim
+et al., 2021; Huang et al., 2022; Tang et al., 2022). Large Language transformer Models (LLMs)
+with strong reasoning capabilities have recently been combined with Vision Transformers (ViTs)
+(Dosovitskiy et al., 2020) to create VLMs (Alayrac et al., 2022; Liu et al., 2023; Bai et al., 2023;
+Laurenc¸on et al., 2024b) where image patch vectors from contrastively trained ViT models (Zhai et al.,
+2023) are fed as input embeddings to the LLM and concatenated with the text-token embeddings.
+
+PaliGemma. The PaliGemma-3B model (Beyer et al., 2024) extends concepts from Pali3 (Chen
+et al., 2023), and projects SigLIP-So400m/14 (Alabdulmohsin et al., 2023) patch embeddings into
+Gemma-2B’s text vector space (Gemma Team et al., 2024). Along with its reasonable size w.r.t.
+other performant VLMs, an interesting property of PaliGemma’s text model is that it is fine-tuned
+with full-block attention on the prefix (instruction text and image tokens). See Appendix E for more
+details.
+
+VLMs display enhanced capabilities in Visual Question Answering, captioning, and document
+understanding (Yue et al., 2023), but are not optimized for retrieval tasks.
+
+
+                                       3

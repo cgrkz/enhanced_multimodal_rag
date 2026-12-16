@@ -1,0 +1,10 @@
+5-1
+Introduction
+Weight and balance data allows the pilot to determine the 
+loaded weight of the aircraft and determine whether or not 
+the loaded center of gravity (CG) is within the allowable 
+range for the weight. See Figure 5-1 for an example of the 
+data necessary for these calculations.
+Single-Engine Aircraft Weight 
+and Balance Computations
+Chapter 5

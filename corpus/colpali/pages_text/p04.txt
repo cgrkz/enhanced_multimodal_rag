@@ -1,0 +1,72 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+3  THE ViDoRe BENCHMARK
+
+Existing benchmarks for contrastive vision-language models primarily evaluate retrieval for natural
+images (Lin et al., 2014; Borchmann et al., 2021; Thapliyal et al., 2022). On the other hand, textual
+retrieval benchmarks (Muennighoff et al., 2022) are evaluated at at textual passage level and are not
+tailored for document retrieval tasks. We fill the gap with ViDoRe, a comprehensive benchmark for
+document retrieval using visual features.
+
+
+3.1  BENCHMARK DESIGN
+
+ViDoRe is designed to comprehensively evaluate retrieval systems on their capacity to match queries
+to relevant documents at the page level. This benchmark encompasses multiple orthogonal subtasks,
+with focuses on various modalities - text, figures, infographics, tables; thematic domains - medical,
+business, scientific, administrative; or languages - English, French. Tasks also span varying levels of
+complexity, in order to capture signals from both weaker and stronger systems. As many systems
+require large amounts of time to index pages (captioning-based approaches can take dozens of seconds
+per page for instance), we limit the number of candidate documents for each retrieval task in order to
+evaluate even complex systems in a reasonable timeframe without sacrificing quality. For trainable
+retrieval systems, we provide a reference training set that can be used to facilitate comparisons.
+
+
+  Dataset         Language   # Queries   # Documents   Description
+
+  Academic Tasks
+ DocVQA          English     500        500           Scanned documents from UCSF Industry
+  InfoVQA          English     500        500             Infographics scrapped from the web
+ TAT-DQA         English     1600       1600           High-quality financial reports
+  arXiVQA          English     500        500              Scientific Figures from arXiv
+ TabFQuAD        French      210        210            Tables scrapped from the web
+
+  Practical Tasks
+  Energy            English     100        1000          Documents about energy
+  Government       English     100        1000           Administrative documents
+  Healthcare         English     100        1000          Medical documents
+  AI                English     100        1000             Scientific documents related to AI
+  Shift Project       French      100        1000           Environmental reports
+
+           Table 1: ViDoRe comprehensively evaluates multimodal retrieval methods.
+
+
+Academic Tasks. We repurpose widely used visual question-answering benchmarks for retrieval
+tasks: for each page-question-answer triplet, we use the question as the query, and the associated page
+as the gold document (Table 1). These academic datasets either focus on single specific modalities
+(Mathew et al., 2020; 2021; Li et al., 2024) or target more varied visually rich documents (Zhu et al.,
+2022). Moreover, we consider TabFQuAD, a human-labeled dataset on tables extracted from French
+industrial PDF documents released with this work. Details can be found in subsection A.1.
+
+Practical tasks. We construct topic-specific retrieval benchmarks spanning multiple domains to
+go beyond repurposed QA datasets and evaluate retrieval in more realistic industrial situations
+(e.g. RAG). To achieve this, we collect publicly accessible PDF documents and generate queries
+pertaining to document pages using Claude-3 Sonnet, a high-quality proprietary vision-language
+model (Anthropic, 2024). In total, we collect 1,000 document pages per topic, which we associate
+with 100 queries extensively filtered for quality and relevance by human annotators. The corpus
+topics are intentionally specific to maximize syntactic proximity between documents, creating more
+challenging retrieval tasks and covering an array of orthogonal domains (Table 1). 2
+
+Evaluation Metrics. We evaluate performance on our benchmark (Requirement R1) using standard
+metrics from the retrieval literature (nDCG, Recall@K, MRR). We report nDCG@5 values as the
+main performance metric in this work and release the complete sets of results along with the models3.
+
+   2Answers are generated alongside queries to (1) ground queries and improve their quality and (2) provide
+resources to foster future work.
+   3https://huggingface.co/vidore
+
+
+                                       4

@@ -1,0 +1,68 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+REPRODUCIBILITY STATEMENT
+
+For transparency, reproducibility and to foster future work, we release our training data, model
+checkpoints (adapters), entire codebase, and complete evaluation benchmark under MIT licenses as
+detailed in the main paper. We also host a public ViDoRe leaderboard16 to foster concurrent work in
+the space. The supplementary material further details training configurations for our models (also
+specified in HuggingFace model repositories), and dives into the process we used to generate synthetic
+data, how latency computations are performed, as well as provides further detailed evaluation results.
+
+
+ACKNOWLEDGEMENTS
+
+This work is partially supported by Illuin Technology, and by a grant from ANRT France. This work
+was performed using HPC resources from the CINES ADASTRA through Grant 2024-AD011015443
+and from IDRIS with grant 2024-AD011015724R1. We extend our warm thanks to Jonathan Dong,
+Caio Corro, Victor Pellegrain and Ender Konukoglu for their valuable feedback on the paper.
+
+
+REFERENCES
+
+Ibrahim Alabdulmohsin, Xiaohua Zhai, Alexander Kolesnikov, and Lucas Beyer. Getting ViT in
+  Shape: Scaling Laws for Compute-Optimal Model Design. 2023. doi: 10.48550/ARXIV.2305.
+  13035. URL https://arxiv.org/abs/2305.13035. Publisher: arXiv Version Number: 5.
+
+Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, Antoine Miech, Iain Barr, Yana Hasson, Karel
+  Lenc, Arthur Mensch, Katie Millican, Malcolm Reynolds, Roman Ring, Eliza Rutherford, Serkan
+  Cabi, Tengda Han, Zhitao Gong, Sina Samangooei, Marianne Monteiro, Jacob Menick, Sebastian
+  Borgeaud, Andrew Brock, Aida Nematzadeh, Sahand Sharifzadeh, Mikolaj Binkowski, Ricardo
+   Barreira, Oriol Vinyals, Andrew Zisserman, and Karen Simonyan. Flamingo: a Visual Language
+  Model for Few-Shot Learning. 2022. doi: 10.48550/ARXIV.2204.14198. URL https://arxiv.
+  org/abs/2204.14198. Publisher: arXiv Version Number: 2.
+
+Anthropic.    The  Claude  3  Model  Family:   Opus,  Sonnet,  Haiku,  2024.   URL
+  https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/
+  Model Card Claude 3.pdf.
+
+Srikar Appalaraju, Bhavan Jasani, Bhargava Urala Kota, Yusheng Xie, and R. Manmatha. DocFormer:
+  End-to-End Transformer for Document Understanding, 2021. URL https://arxiv.org/abs/
+  2106.11539. Version Number: 2.
+
+Jinze Bai, Shuai Bai, Shusheng Yang, Shijie Wang, Sinan Tan, Peng Wang, Junyang Lin, Chang
+  Zhou, and Jingren Zhou. Qwen-VL: A Versatile Vision-Language Model for Understanding,
+   Localization, Text Reading, and Beyond.  2023.  doi: 10.48550/ARXIV.2308.12966. URL
+  https://arxiv.org/abs/2308.12966. Publisher: arXiv Version Number: 3.
+
+Payal Bajaj, Daniel Campos, Nick Craswell, Li Deng, Jianfeng Gao, Xiaodong Liu, Rangan Ma-
+  jumder, Andrew McNamara, Bhaskar Mitra, Tri Nguyen, Mir Rosenberg, Xia Song, Alina Stoica,
+  Saurabh Tiwary, and Tong Wang. MS MARCO: A Human Generated MAchine Reading COmpre-
+  hension Dataset, 2016. URL https://arxiv.org/abs/1611.09268. Version Number: 3.
+
+Lucas Beyer, Andreas Steiner, Andr´e Susano Pinto, Alexander Kolesnikov, Xiao Wang, Daniel Salz,
+  Maxim Neumann, Ibrahim Alabdulmohsin, Michael Tschannen, Emanuele Bugliarello, Thomas
+   Unterthiner, Daniel Keysers, Skanda Koppula, Fangyu Liu, Adam Grycner, Alexey Gritsenko,
+  Neil Houlsby, Manoj Kumar, Keran Rong, Julian Eisenschlos, Rishabh Kabra, Matthias Bauer,
+  Matko Boˇsnjak, Xi Chen, Matthias Minderer, Paul Voigtlaender, Ioana Bica, Ivana Balazevic, Joan
+  Puigcerver, Pinelopi Papalampidi, Olivier Henaff, Xi Xiong, Radu Soricut, Jeremiah Harmsen,
+  and Xiaohua Zhai. Paligemma: A versatile 3b vlm for transfer, 2024. URL https://arxiv.org/
+  abs/2407.07726.
+
+  16https://huggingface.co/spaces/vidore/vidore-leaderboard
+
+
+                                       11

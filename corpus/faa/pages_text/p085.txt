@@ -1,0 +1,120 @@
+9-13
+Figure 9-40. Loading data for passenger configuration.
+Row 1    F.S. 210
+Crew    F.S. 129
+Fwd. press BHD   F.S. 84.0
+Aft press BHD   F.S. 557.5
+Row 2    F.S. 230
+Row 3    F.S. 260
+Row 4    F.S. 290
+Row 5    F.S. 320
+Row 6    F.S. 350
+Row 7    F.S. 380
+Row 8    F.S. 410
+Row 9    F.S. 440
+Loading Data Standard Seating
+F.S. 456.0
+F.S. 509.5
+F.S. 150.6
+F.S. 43.0
+F.S. 5177.35
+F.S. 513.5
+F.S. 453.5
+F.S. 175.6
+F.S. 150.6
+Aft baggage/cargo compt. (Aft section)
+Aft baggage/cargo compt. (Fwd. section)
+Aft partition
+Baggage web
+Fwd. cabin baggage compt.
+Nose baggage compt.
+Baggage/cargo location 
+ 
+ 
+Maximum Weight 
+ 
+ 
+ 
+           Arm
+Nose baggage compartment ................... ............................................150....................................................................................................65.5
+Forward cabin baggage compartment.250.................................163.5
+ 
+(includes up to 100 pounds that may be 
+ 
+suspended from clothes rod)
+Aft baggage/cargo compartment 
+Fwd. section...................880....................................................................................................483.5
+ 
+ 
+Aft section.......................630....................................................................................................533.0
+Note
+For compartment loading that results in only partial utilization of total compartment volume, load items must be
+distributed or secured in a manner that precludes shifting under normally anticipated operating conditions.
+Figure 9-41. Determining the loaded weight and CG of a Beech 1900 in the passenger configuration.
+Item
+Weight
+Arm
+Moment/100
+CG
+25,823
+439
+600
+575
+494
+493
+608
+1,190
+722
+164
+967
+3,198
+7,866
+43,139
+292.9
+Airplane basic EW
+Crew
+Passengers
+ Row 1
+ Row 2
+ Row 3
+ Row 4
+ Row 5
+ Row 6
+ Row 7
+ Row 8
+ Row 9
+Baggage
+ Nose
+ Forward cabin
+ Aft (forward section)
+ Aft (aft section)
+Fuel jet A @ +25 °C
+ 390 gallons 
+9,226
+340
+300
+250
+190
+170
+190
+340
+190
+100
+200
+600
+2,633
+14,729
+129
+210
+230
+260
+290
+320
+350
+380
+410
+440
+65.5
+163.6
+483.5
+533.0

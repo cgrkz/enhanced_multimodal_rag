@@ -1,0 +1,411 @@
+9-14
+Figure 9-42. Weight and moments—occupants.
+Weight
+ Moment/100
+80
+90
+100
+110
+120
+130
+140
+150
+160
+170
+180
+190
+200
+210
+220
+230
+240
+250
+103
+116
+129
+142
+155
+168
+181
+194
+206
+219
+232
+245
+258
+271
+284
+297
+310
+323
+160
+180
+200
+220
+240
+260
+280
+300
+320
+340
+360
+380
+400
+420
+440
+460
+480
+500
+184
+207
+230
+253
+276
+299
+322
+345
+368
+391
+414
+437
+460
+483
+506
+529
+552
+575
+208
+234
+260
+286
+312
+338
+364
+390
+416
+442
+468
+494
+520
+546
+572
+598
+624
+650
+232
+261
+290
+319
+348
+377
+406
+435
+464
+493
+522
+551
+680
+609
+638
+667
+696
+725
+256
+288
+320
+352
+384
+416
+448
+480
+512
+544
+576
+608
+640
+672
+704
+736
+768
+800
+280
+315
+350
+385
+420
+455
+490
+525
+560
+595
+630
+665
+700
+735
+770
+805
+840
+875
+304
+342
+380
+418
+456
+494
+532
+570
+608
+646
+684
+722
+760
+798
+836
+874
+912
+950
+328
+369
+410
+451
+492
+533
+574
+615
+656
+697
+738
+779
+820
+861
+902
+943
+984
+1025
+352
+396
+440
+484
+528
+572
+616
+660
+704
+748
+792
+836
+880
+924
+968
+1012
+1056
+1100
+Useful Load Weights and Moments—Occupants
+Crew
+Cabin seats
+F.S.
+129
+F.S.
+200
+F.S.
+230
+F.S.
+260
+F.S.
+290
+F.S.
+320
+F.S.
+350
+F.S.
+380
+F.S.
+410
+F.S.
+440
+Figure 9-43. Weight and moments—baggage.
+Weight
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+150
+200
+250
+300
+350
+400
+450
+500
+550
+600
+630
+650
+700
+750
+800
+850
+880
+7
+13
+20
+26
+33
+39
+46
+52
+59
+66
+98
+16
+33
+49
+65
+82
+98
+115
+131
+147
+164
+245
+327
+409
+48
+97
+145
+193
+242
+290
+338
+387
+435
+484
+725
+967
+1209
+1450
+1692
+1934
+2176
+2418
+2659
+2901
+3046
+3143
+3384
+3626
+3868
+4110
+4255
+53
+107
+160
+213
+266
+320
+373
+426
+480
+533
+800
+1066
+1332
+1599
+1866
+2132
+2398
+2665
+2932
+3198
+3358
+ Moment/100
+Useful Load Weights and Moments—Baggage
+Nose 
+baggage
+compartment
+F.S. 65.5
+Forward
+cabin
+baggage
+compartment
+F.S. 163.6
+AFT baggage/
+cargo
+compartment
+(Forward
+section)
+F.S. 483.5
+AFT baggage/
+cargo
+compartment
+(Aft
+section)
+F.S. 533.0
+Figure 9-44. Density variation of aviation fuel.
+−40 
+−30 
+−20 
+−10 
+0 
+10 
+20 
+30 
+40
+7.5
+7.0
+6.5
+6.0
+5.5
+Aviation kerosene jet A & Jet A1
+Jet B (JP-4)
+Aviation gasoline grade 100/130
+NOTE: The fuel quantity indicator 
+is calibrated for correct indication 
+when using aviation kerosene jet 
+A and jet A1. When using other 
+fuels, multiply the indicated fuel 
+quantity in pounds by 0.99 for jet 
+B (JP-4) or by aviation gasoline 
+(100/130) to obtain actual fuel 
+quantity in pounds.
+Aviation 
+kerosene 
+Jet A and 
+Jet A1 
+0.812
+Jet B (JP-4) 
+0.785
+AV gas grade 
+100/130 
+0.703
+Average 
+specific
+gravity
+at 15 °C 
+(59 °F)
+Fuel             
+Specific weight (lb/US gal)
+Temperature (°C)
+ 1.	 The crew weight and the weight of each passenger is 
+entered into the manifest. The moment/100 for each 
+occupant is determined by multiplying the weight by 
+the arm and dividing by 100. This data is available in 
+the AFM and is shown in the Weight and Moments— 
+Occupants table. [Figure 9-42]
+2.	
+The weight of the baggage in each compartment used 
+is entered with its moment/100. This is determined 
+in the Weights and Moments—Baggage table. 
+[Figure 9-43]
+3.	
+Determine the weight of the fuel. Jet A fuel has 
+a nominal specific gravity at +15  °C of 0.812 
+and weighs 6.8 pounds per gallon, but at +25 °C, 
+according to the Density Variation of Aviation Fuel 
+Chart [Figure 9-44], it weighs 6.75 lb/gal. Using this 

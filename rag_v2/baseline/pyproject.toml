@@ -1,0 +1,14 @@
+[project]
+name = "baseline-env"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "faiss-cpu>=1.16.1",
+    "numpy>=2.5.5",
+    "peft==0.17.1",
+    "pillow>=13.0.0",
+    "torch>=2.6",
+    "torchvision>=0.29.2",
+    "transformers>=4.52,<4.57",
+]

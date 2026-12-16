@@ -1,0 +1,170 @@
+9-18
+Figure 9-51. Loading data for cargo configuration.
+Section A
+Section B
+Section C
+Section D
+Section E
+Section F
+Section G
+Section H
+Section I
+Section K
+Sec
+J
+F.S. 210
+F.S. 240
+F.S. 270
+F.S. 300
+F.S. 330
+F.S. 360
+F.S. 390
+F.S. 420
+F.S. 480
+F.S. 513.5
+F.S. 450
+A 
+600 
+F.S. 225.0
+B 
+600 
+F.S. 255.0
+C 
+600 
+F.S. 285.0
+D 
+600 
+F.S. 315.0
+E 
+600 
+F.S. 345.0
+F 
+600 
+F.S. 375.0
+G 
+600 
+F.S. 405.0
+H 
+600 
+F.S. 435.0
+I 
+600 
+F.S. 465.0
+J 
+250 
+F.S. 499.5
+K 
+565 
+F.S. 533.0
+Section
+Notes:
+1. All cargo in sections A 
+ 
+through J must be 
+ 
+supported on the seat
+ 
+tracks and secured to the
+ 
+seat tracks and side seat
+ 
+rails by an FAA-approved 
+ 
+system.
+2. Concentrated cargo loads
+ 
+in sections A through L
+ 
+must not exceed 100 lb
+ 
+per square foot.
+3. Cargo in sections K and L
+ 
+must be retained by 
+ 
+baggage webs and
+ 
+partitions provided as part 
+ 
+of standard airplane.
+4. Any exception to the
+ 
+above procedures 
+ 
+requires approval by a local 
+ 
+FAA office. 
+Centroid
+arm
+Maximum
+structural
+capacity
+Loading cargo configuration
+should be taken into account. Examples of items that can 
+move during flight are:
+•	
+Flight deck crew members moving to the lavatory. 
+•	
+Flight attendants moving throughout the cabin. 
+•	
+Service carts moving throughout the cabin.
+•	
+Passengers moving throughout the cabin.
+•	
+Passengers moving to the lavatory.
+Determining Changes in Weight and CG 
+When the Aircraft Is Operated in Its Cargo 
+Configuratio
+To determine changes in weight and CG when the aircraft 
+is operated in its cargo configuration, the Beech 1900 is 
+used as an example. Figure 9-51 illustrates the airplane 
+configuration. Notice that the arm of each cargo section is 
+the centroid of that section.
+ 
+The flight manifest of the Beech 1900 in the cargo 
+confi uration is illustrated in Figure 9-52. The BOW includes 
+the pilots and their baggage and there is no separate item 
+for them. 
+At the standard temperature of 15 °C, the fuel weighs 6.8 
+pounds per gallon. Refer to Figure 9-45 to determine the 
+weight and moment index of 370 gallons of Jet A fuel. The 
+CG under these loading conditions is located at station 296.2.
+Determining the CG Shift When Cargo Is Moved 
+From One Section to Another
+To calculate the CG when cargo is shifted from one section 
+to another, use the formula found in Figure 9-53. If the cargo 
+is moved forward, the CG is subtracted from the original CG. 
+If the cargo is shifted aft, add the CG to the original.
+Determining the CG Shift When Cargo Is Added 
+or Removed
+To calculate the CG when cargo is added or removed, add or 
+subtract the weight and moment index of the affected cargo to 
+the original loading chart. Determine the new CG by dividing 
+the new moment index by the new total weight, and multiply 
+this by the reduction factor. [Figure 9-54]
+Determining Which Limits Are Exceeded
+When preparing an aircraft for flight,consider all parameters 
+and check to determine that no limits have been exceeded. 
+Consider the parameters below, and determine which limit, 
+if any, has been exceeded.
+•	
+The aircraft in this example has a basic empty weight 
+of 9,005 pounds and a moment index of 25,934 pound 
+inches/100.
+•	
+The crew weight is 340 pounds and its moment/100 
+is 439.
+•	
+The passengers and baggage have a weight of 3,950 
+pounds and a moment/100 of 13,221.
+•	
+The fuel is computed at 6.8 lb/gal. The ramp load is 
+340 gallons or 2,312 pounds. Fuel used for start and 
+taxi is 20 gallons, or 136 pounds. Fuel remaining at 
+landing is 100 gallons, or 680 pounds.
+•	
+Maximum takeoff weight is 16,600 pounds.
+•	
+Maximum zero fuel weight is 14,000 pounds.
+•	
+Maximum landing weight is 16,000 pounds.

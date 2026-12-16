@@ -1,3 +1,5 @@
+> **Dec 2026 rebuild:** this branch adds [`rag_v2/`](rag_v2/). It contains a rebuilt pipeline (BM25 + Qwen3 dense + late-interaction page retrieval, fusion, a reranker, and cited answers that say "not found" when the evidence is missing). It also has a hand-written gold-question harness, which runs this original system and v2 on the same questions, and JSONL traces of every run (`rag_v2/runs/`). The original code below is unchanged.
+
 # Multimodal RAG System with Jina Embeddings
 
 A Retrieval-Augmented Generation (RAG) pipeline that combines text and image retrieval using Jina AI's multimodal embeddings (v4) with Google's Gemini for enhanced query processing and answer generation.

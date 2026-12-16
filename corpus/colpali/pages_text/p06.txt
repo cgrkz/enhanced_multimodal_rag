@@ -1,0 +1,67 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+4  LATE INTERACTION BASED VISION RETRIEVAL
+
+4.1  ARCHITECTURE
+
+Vision-Language Models. Encouraged by their strong document understanding capabilities, we
+propose adapting recent VLMs for retrieval. The key concept is to leverage the alignment between
+output embeddings of text and image tokens acquired during multi-modal fine-tuning. To this extent,
+we introduce ColPali, a Paligemma-3B extension that is capable of generating ColBERT-style multi-
+vector representations of text and images (Figure 1). PaliGemma-3B is a strong candidate due to its
+small size, the many released checkpoints fine-tuned for different image resolutions and tasks, and
+the promising performances on various document understanding benchmarks. We add a projection
+layer to map each of the language model’s output token embeddings (whether from text or image
+tokens) to a vector space of reduced dimension D = 128 as used in the ColBERT paper (Khattab &
+Zaharia, 2020) to keep lightweight bag-of-embedding representations.
+Late Interaction. Given query q and document d, we denote as Eq ∈RNq×D and Ed ∈RNd×D
+their respective multi-vector representation in the common embedding space RD, where Nq and Nd
+are respectively the number of vectors in the query and in the document page embeddings. The late
+interaction operator, LI (q, d), is the sum over all query vectors Eq (j), of its maximum dot product
+⟨·|·⟩with each of the Nd document embedding vectors Ed(1:Nd).
+
+                        LI (q, d) = X   j∈[|1,Nd|]⟨Eqmax      (i)|Ed (j)⟩                          (1)
+                                              i∈[|1,Nq|]
+
+Contrastive Loss. The Late Interaction operation is fully differentiable, enabling backpropagation.
+Let a batch {qk, dk}k∈[|1,b|] composed of b query-page pairs, where for all k ∈[|1, b|], the document
+page dk is the document corresponding to query qk. Following Khattab & Zaharia (2020), we define
+our in-batch contrastive loss L as the softmaxed cross-entropy of the positive scores s+k = LI (qk, dk)
+w.r.t. to the maximal in-batch negative scores s−k = max  LI (qk, dl)6:                                                                      l,l̸=k
+
+
+                         b                                                                     b
+                                              1                   "     exp s+k      #                X      L = −1 X                       log                            =                                                           log 1 + exp s−k −s+k           (2)                 b
+                 k=1                       exp s+k + exp s−k       b k=1
+
+4.2  MODEL TRAINING
+
+Dataset. Our training dataset of 118,695 query-page pairs is comprised of train sets of openly
+available academic datasets (63%) and a synthetic dataset made up of pages from web-crawled PDF
+documents and augmented with VLM-generated (Claude-3 Sonnet) pseudo-questions (37%). Dataset
+split details are given in subsection A.3. Our training set is fully English by design, enabling us to
+study zero-shot generalization to non-English languages7. We explicitly verify no multi-page PDF
+document is used both ViDoRe and in the train set to prevent evaluation contamination. A validation
+set is created with 2% of the samples to tune hyperparameters. We openly release the training dataset8
+for reproducibility and to encourage further research.
+
+Parameters. All models are trained for 1 epoch on the train set. Unless specified otherwise, we train
+models in bfloat16 format, use low-rank adapters (LoRA, Hu et al. (2021)) with α = 32 and r = 32
+on the transformer layers from the language model, as well as the final randomly initialized projection
+layer, and use a paged adamw 8bit optimizer. We train on an 8 GPU setup with data parallelism, a
+learning rate of 5e −5 with linear decay with 2.5% warmup steps, and a batch size of 32.
+
+Query Augmentation. As in Khattab & Zaharia (2020), we append 5 <unused0> tokens to the query
+tokens to serve as a soft, differentiable query expansion or re-weighting mechanism.
+
+   6We reformulate the loss to leverage the numerically stable softplus function where softplus(x) =
+log (1 + exp (x))
+   7Multilingual data is present in the pretraining corpus of the language model (Gemma-2B) and potentially
+occurs during PaliGemma-3B’s multimodal training.
+   8https://huggingface.co/datasets/vidore/colpali train set
+
+
+                                       6

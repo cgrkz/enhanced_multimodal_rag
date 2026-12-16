@@ -1,0 +1,37 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+F  EXAMPLES FROM THE ViDoRe BENCHMARK
+
+
+
+
+
+                                   Energy
+
+
+   Query: What types of accounts or Query: What is the estimated to- Query: What is the projected
+    products allow investors to defer  tal savings for a PV system in peak electricity demand in Cali-
+    paying taxes?               Durham under the net metering fornia for the year 2030?
+                                               (flat rate) billing option over the
+                                    system’s useful life of 25 years?
+
+
+
+
+
+                                        Artificial Intelligence
+
+
+   Query: What are some common Query: What did the robot moni- Query: What is the key approach
+   outcome areas targeted by TAII tor to determine when to activate used in the PDP architecture?
+    for different age groups?         or deactivate the blower motor
+                                and blinker?
+
+
+
+
+
+                                       24

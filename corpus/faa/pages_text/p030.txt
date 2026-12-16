@@ -1,0 +1,101 @@
+2-10
+Figure 2-16. Weight and balance report.
+Item
+C.G. Arm (in)
+Moment (lb-in/1,000)
+Standard empty weight
+Optional equipment
+Special installation
+Paint
+Unusable fuel
+Basic empty weight
+ 
+1,876.0
+ 
+1.2
+ 
+6.2
+ 
+—
+ 
+30.0
+ 
+1,913.4
+ 67,798.6
+ 
+16.7
+ 
+257.3
+ 
+—
+ 
+1,380.0
+ 69,452.6
+ 
+36.1
+ 
+13.9
+ 
+41.5
+ 
+—
+ 
+46.0
+Aircraft Serial No. 18259080
+FAA Registration No. N42565
+Date: 4-22-09
+Weight (lb)      × 
+Figure 2-15. Sample excerpt from TCDS A00009CH (continued).
+Note 3. 
+FAA approved Airworthiness Limitations are included in Section 4 of the Airplane Maintenance Manual (AMM) 
+Document No. 12137-001 for model SR20, and 13773-001 for model SR22. 
+Note 4. 
+Exterior colors are limited to those specified in the latest FAA accepted revision of the Airplane Maintenance 
+Manual (AMM) Document No. 12137-001 for model SR20, and 13773-001 for model SR22. 
+Note 5. 
+Major structural repairs must be accomplished in accordance with FAA approved Cirrus  
+ 
+Design repair methods or other methods approved by the FAA. 
+Note 6. 
+For Model SR22 S/N 0002 thru 2333, 2335 thru 2419, and 2421 thru 2437 a maximum landing weight exists 
+along the line between 141.4 inches at 3210 lbs and 142.7 inches at 3400 lbs. 
+Data Pertinent to all Models
+The location of the datum is specified and is described, for 
+example, as: 100 inches in front of the forward face of the 
+firewall bulkhead.
+Manufacturer-Furnished Information
+When an aircraft is initially certificated,its empty weight and 
+EWCG are determined and recorded in the weight and balance 
+record, such as the one in Figure 2-16. Notice in this figur 
+that the moment is expressed as “Moment (lb-in/1,000).” This 
+is a moment index, which means that the moment, a very 
+large number, has been divided by 1,000 to make it more 
+manageable. Chapter 4, Light Sport Aircraft—Weight and 
+Balance Control, discusses moment indices in more detail.
+The aircraft is furnished with an equipment list, specifies
+all the required equipment and all equipment approved for 
+installation in the aircraft. The weight and arm of all installed 
+equipment are included on the list and checked prior to the 
+aircraft leaving the factory.
+When an aircraft mechanic or repairman adds or removes 
+any item on the equipment list, he or she must change the 
+weight and balance record to indicate the new empty weight 
+and EWCG, and the equipment list is revised to show 
+which equipment is actually installed. Figure 2-17 is from a 
+comprehensive equipment list that includes all of the items 
+of equipment approved for this particular model of aircraft. 
+The pilot’s operating handbook (POH) for each individual 
+aircraft includes an aircraft-specific equipment list of the 
+items from this master list. When any item is added to or 
+removed from the aircraft, its weight and arm are determined 
+in the equipment list and used to update the weight and 
+balance record. The POH and airplane flight manual (AFM) 
+also contain CG moment envelopes and loading graphs. 
+Examples of the use of these helpful graphs are given in 
+Chapter 5, Single-Engine Aircraft Weight and Balance 
+Computations.
+In addition to the weight and balance report and equipment 
+list, the manufacturer also provides a CG range chart. The 
+CG range can be found in text form in the TCDS. The CG 
+range chart is furnished in the POH.
+ 

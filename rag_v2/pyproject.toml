@@ -1,0 +1,31 @@
+[project]
+name = "rag-v2"
+version = "0.1.0"
+description = "Rebuilt multimodal RAG (hybrid BM25 + dense + late-interaction visual retrieval, rerank, cited answers) with a gold-question harness"
+authors = [
+    { name = "Chaitanya Gupta" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "bm25s>=0.3.17",
+    "faiss-cpu>=1.16.1",
+    "google-genai>=3.9.0",
+    "huggingface-hub[hf-xet]>=0.36.2",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "pymupdf>=2.2",
+    "pymupdf4llm>=2.2",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.0",
+    "torch>=2.6",
+    "torchvision>=0.29.2",
+    "transformers>=5.4",
+]
+
+[project.scripts]
+rag-v2 = "rag_v2:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"

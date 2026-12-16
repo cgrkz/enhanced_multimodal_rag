@@ -1,0 +1,71 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+Burton H. Bloom. Space/time trade-offs in hash coding with allowable errors. Commun. ACM, 13(7):
+  422–426, July 1970. ISSN 0001-0782. doi: 10.1145/362686.362692. URL https://doi.org/
+  10.1145/362686.362692. Place: New York, NY, USA Publisher: Association for Computing
+  Machinery.
+
+Łukasz Borchmann, Michał Pietruszka, Tomasz Stanislawek, Dawid Jurkiewicz, Michał Turski,
+  Karolina Szyndler, and Filip Grali´nski. DUE: End-to-End Document Understanding Benchmark.
+  In Thirty-fifth Conference on Neural Information Processing Systems Datasets and Benchmarks
+  Track (Round 2), 2021. URL https://openreview.net/forum?id=rNs2FvJGDK.
+
+Jianlv Chen, Shitao Xiao, Peitian Zhang, Kun Luo, Defu Lian, and Zheng Liu. BGE M3-Embedding:
+  Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge
+   Distillation, 2024. URL https://arxiv.org/abs/2402.03216. Version Number: 3.
+
+Xi Chen, Xiao Wang, Lucas Beyer, Alexander Kolesnikov, Jialin Wu, Paul Voigtlaender, Basil
+  Mustafa, Sebastian Goodman, Ibrahim Alabdulmohsin, Piotr Padlewski, Daniel Salz, Xi Xiong,
+  Daniel Vlasic, Filip Pavetic, Keran Rong, Tianli Yu, Daniel Keysers, Xiaohua Zhai, and Radu
+   Soricut. PaLI-3 Vision Language Models: Smaller, Faster, Stronger, 2023. URL https://arxiv.
+  org/abs/2310.09199. Version Number: 2.
+
+Benjamin Clavi´e, Antoine Chaffin, and Griffin Adams. Reducing the Footprint of Multi-Vector
+   Retrieval with Minimal Performance Impact via Token Pooling, 2024. URL https://arxiv.org/
+  abs/2409.14683. Version Number: 1.
+
+Cohere. Introducing Rerank 3: A New Foundation Model for Efficient Enterprise Search & Retrieval,
+  April 2024. URL https://cohere.com/blog/rerank-3.
+
+Tri Dao. Flashattention-2: Faster attention with better parallelism and work partitioning, 2023. URL
+  https://arxiv.org/abs/2307.08691.
+
+Timoth´ee Darcet, Maxime Oquab, Julien Mairal, and Piotr Bojanowski. Vision Transformers Need
+  Registers.  2023.  doi: 10.48550/ARXIV.2309.16588. URL https://arxiv.org/abs/2309.
+  16588. Publisher: [object Object] Version Number: 2.
+
+Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. BERT: Pre-training of Deep
+  Bidirectional Transformers for Language Understanding, 2018. URL https://arxiv.org/abs/
+  1810.04805. Version Number: 2.
+
+Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xiaohua Zhai, Thomas
+   Unterthiner, Mostafa Dehghani, Matthias Minderer, Georg Heigold, Sylvain Gelly, Jakob Uszkoreit,
+  and Neil Houlsby. An Image is Worth 16x16 Words: Transformers for Image Recognition at
+  Scale. 2020. doi: 10.48550/ARXIV.2010.11929. URL https://arxiv.org/abs/2010.11929.
+  Publisher: arXiv Version Number: 2.
+
+Zheng Ge, Songtao Liu, Feng Wang, Zeming Li, and Jian Sun. YOLOX: Exceeding YOLO Series in
+  2021, 2021. URL https://arxiv.org/abs/2107.08430. Version Number: 2.
+
+Gemma Team, Thomas Mesnard, Cassidy Hardin, Robert Dadashi, Surya Bhupatiraju, Shreya Pathak,
+  Laurent Sifre, Morgane Rivi`ere, Mihir Sanjay Kale, Juliette Love, Pouya Tafti, L´eonard Hussenot,
+  Pier Giuseppe Sessa, Aakanksha Chowdhery, Adam Roberts, Aditya Barua, Alex Botev, Alex
+  Castro-Ros, Ambrose Slone, Am´elie H´eliou, Andrea Tacchetti, Anna Bulanova, Antonia Paterson,
+  Beth Tsai, Bobak Shahriari, Charline Le Lan, Christopher A. Choquette-Choo, Cl´ement Crepy,
+  Daniel Cer, Daphne Ippolito, David Reid, Elena Buchatskaya, Eric Ni, Eric Noland, Geng Yan,
+  George Tucker, George-Christian Muraru, Grigory Rozhdestvenskiy, Henryk Michalewski, Ian
+  Tenney, Ivan Grishchenko, Jacob Austin, James Keeling, Jane Labanowski, Jean-Baptiste Lespiau,
+   Jeff Stanway, Jenny Brennan, Jeremy Chen, Johan Ferret, Justin Chiu, Justin Mao-Jones, Katherine
+  Lee, Kathy Yu, Katie Millican, Lars Lowe Sjoesund, Lisa Lee, Lucas Dixon, Machel Reid, Maciej
+  Mikuła, Mateo Wirth, Michael Sharman, Nikolai Chinaev, Nithum Thain, Olivier Bachem, Oscar
+  Chang, Oscar Wahltinez, Paige Bailey, Paul Michel, Petko Yotov, Rahma Chaabouni, Ramona
+  Comanescu, Reena Jana, Rohan Anil, Ross McIlroy, Ruibo Liu, Ryan Mullins, Samuel L Smith,
+  Sebastian Borgeaud, Sertan Girgin, Sholto Douglas, Shree Pandya, Siamak Shakeri, Soham De,
+  Ted Klimenko, Tom Hennigan, Vlad Feinberg, Wojciech Stokowiec, Yu-hui Chen, Zafarali Ahmed,
+
+
+                                       12

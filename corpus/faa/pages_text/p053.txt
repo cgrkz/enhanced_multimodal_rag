@@ -1,0 +1,90 @@
+5-5
+550
+500
+450
+400
+350
+300
+250
+200
+150
+100
+50
+0
+250
+225
+200
+175
+150
+125
+100
+75
+50
+25
+0
+0 
+5 
+10 
+15 
+20 
+25 
+30 
+35
+0 
+50 
+100 
+150 
+200 
+250 
+300 
+350 
+400
+Load moment/1,000 (lb-in)
+Load weight (lb)
+Load weight (kg)
+Load moment/1,000 (kg-mm)
+Note:  Line representing adjustable seats shows pilot and front seat passenger CG on adjustable seat positioned for an 
+ 
+average occupant. Refer to the Loading Arrangements diagram for forward and aft limits of occupant CG range. 
+80 (302.8)
+70 (265.0)
+65 gal reduced
+Loading graph
+60 (227.1)
+50 (189.3)
+40 (151.4)
+30 (113.6)
+20 (75.7)
+10 (37.9)
+88 gal max (333.1liters)
+Baggage (Area “B”) (60 lb max)
+Baggage (Area “A”) (100 lb max)
+Fuel (6 lb/gal)
+Pilot & front passenger
+2nd row passengers or cargo
+Figure 5-6. Typical loading graph.
+Figure 5-7. Loading schedule chart.
+Item
+Weight
+Moment/1,000
+67.7
+Airplane (BEW)
+Front seats
+Rear seats
+Fuel
+Baggage A
+Baggage B
+Total
+1,874
+300
+175
+528
+100
+50
+3,027
+11.1
+12.9
+24.6
+9.7
+5.8
+131.8

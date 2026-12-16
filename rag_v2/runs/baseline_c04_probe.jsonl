@@ -1,0 +1,6 @@
+{"variant": "as stored (original)", "chars": 6991, "rank_for_c04_recall@1": 23, "rank_for_c01_ndcg@5": 19}
+{"variant": "caption moved to the top", "chars": 6991, "rank_for_c04_recall@1": 11, "rank_for_c01_ndcg@5": 15}
+{"variant": "padding spaces collapsed", "chars": 2566, "rank_for_c04_recall@1": 21, "rank_for_c01_ndcg@5": 18}
+{"variant": "caption first + padding collapsed", "chars": 2566, "rank_for_c04_recall@1": 10, "rank_for_c01_ndcg@5": 10}
+{"variant": "heading + caption only (no table)", "chars": 270, "rank_for_c04_recall@1": 1, "rank_for_c01_ndcg@5": 10}
+{"variant": "table rows only (no caption)", "chars": 6769, "rank_for_c04_recall@1": 26, "rank_for_c01_ndcg@5": 20}

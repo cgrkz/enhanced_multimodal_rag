@@ -1,0 +1,41 @@
+{
+  "colpali": {
+    "tables_with_caption": 7,
+    "questions": 21,
+    "MRR_dense": 0.793,
+    "MRR_dense+caption": 0.752,
+    "hit@1_dense": 14,
+    "hit@1_dense+caption": 12,
+    "changed": [
+      [
+        "c04",
+        7,
+        3
+      ],
+      [
+        "c08",
+        4,
+        5
+      ],
+      [
+        "c11",
+        1,
+        2
+      ],
+      [
+        "c17",
+        1,
+        2
+      ]
+    ]
+  },
+  "faa": {
+    "tables_with_caption": 41,
+    "questions": 17,
+    "MRR_dense": 0.863,
+    "MRR_dense+caption": 0.863,
+    "hit@1_dense": 13,
+    "hit@1_dense+caption": 13,
+    "changed": []
+  }
+}

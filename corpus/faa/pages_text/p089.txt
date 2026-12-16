@@ -1,0 +1,99 @@
+9-17
+Figure 9-47. Changes in CG caused by shifting passenger seats.
+Item
+Weight
+Arm
+Moment/100
+CG
+(−) 600
+(−) 575
+(+) 1,230
+(+) 1,100
+43,139
+(+) 1,155
+44,294
+300.7
+ Row 1
+ Row 2
+ 
+ Row 8
+ Row 9
+Original conditions
+Changes
+New conditions
+(−) 300
+(−) 250
+(+) 300
+(+) 250
+14,729
+0
+14,729
+200
+230
+410
+440
+Figure 9-48. Determining the new CG at fuselage station.
+(            )
+CG =                              × 100
+43,139 + 1,155
+14,729
+= 300.7
+Figure 9-49. Determining the new CG at station after CG has 
+shifted aft.
+CG = Weight shifted × Distance shifted
+Total weight
+= 550 × 210
+14,729
+= 7.8 inches
+= 292.9 + 7.8
+CG = Original CG +   CG
+= 300.7 inches aft of datum
+Figure 9-50. One passenger configuration of a B737-800.
+Mixed class:
+ 
+12 first class seats at 36-inch pitch
+ 
+148 economy class seats at 32-inch pitch
+G
+C
+C
+G
+A
+A
+G
+L
+G
+A
+A
+L
+A
+In a large cabin aircraft with high-density seating such as 
+the B737-800, the operator must account for the seating of 
+passengers in the cabin [Figure 9-50]. If assigned seating 
+is used to determine passenger location, the operator 
+must implement procedures to ensure the assignment of 
+passenger seating is incorporated into the loading procedure. 
+It is recommended that the operator take into account the 
+possibility that some passengers may not sit in their assigned 
+seats. 
+ 
+If the actual seating location of each passenger is not known, 
+the operator may assume that all passengers are seated 
+uniformly throughout the cabin or a specified subsection of 
+the cabin. Reasonable assumptions can be made about the 
+manner in which people distribute themselves throughout 
+the cabin. For example, window seats are occupied first 
+followed by aisle seats, followed by the remaining seats 
+(window-aisle-remaining seating). Both forward and rear 
+loading conditions should be considered. The passengers may 
+fill up the window, aisle, and remaining seats from the front 
+of the aircraft to the back, or the back to the front. 
+ 
+If necessary, the operator may divide the passenger cabin 
+into subsections or zones and manage the loading of each 
+zone individually. It can be assumed that passengers will be 
+sitting uniformly throughout each zone. 
+Another consideration is the inflightmovement of passengers, 
+crew, and equipment. It is assumed that all passengers, crew, 
+and equipment are secured when the aircraft is in the takeoff 
+or landing configuration. Standard operating procedures 

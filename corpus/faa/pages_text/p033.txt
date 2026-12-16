@@ -1,0 +1,14 @@
+3-1
+Introduction
+Chapter 2, Weight and Balance Theory, explained the theory 
+of weight and balance and gave examples of the way the 
+center of gravity (CG) could be found for a lever loaded 
+with several weights. In this chapter, the practical aspects 
+of weighing an airplane and locating its CG are discussed. 
+Formulas are introduced that allow the CG location to be 
+measured in inches from various datum locations and in 
+percentage of the mean aerodynamic chord (MAC).
+Weighing the Aircraft and 
+Determining the Empty Weight 
+Center of Gravity
+Chapter 3

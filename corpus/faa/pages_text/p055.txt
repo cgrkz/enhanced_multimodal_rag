@@ -1,0 +1,10 @@
+6-1
+Introduction
+Weight and balance computations for small multiengine 
+airplanes are similar to those discussed for single-engine 
+airplanes. See Figure 6-1 for an example of weight and 
+balance data for a typical light twin-engine airplane.
+Multiengine Aircraft 
+Weight and Balance 
+Computations
+Chapter 6

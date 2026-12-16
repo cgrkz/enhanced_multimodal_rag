@@ -1,0 +1,69 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+   (%) 100
+         98
+         96       Dataset
+                          Shift
+         94        InfoVQA       NDCG@5 92        Energy
+                  TabFQuad
+         90       DocVQA
+         88        ArxivQA         Relative            Average
+         86
+              1       2       3       4       5       6       7
+                        Pool Factor
+
+
+Figure 3: (Left: Token Pooling) Relative performance degradation when reducing the number of
+stored embeddings per document. (Right: Interpretability) For each term in a user query, ColPali
+identifies the most relevant document image patches (highlighted zones) and computes a query-to-
+page matching score.
+
+
+5.3  INTERPRETABILITY
+
+By superimposing the late interaction heatmap on top of the original image, we can visualize the
+most salient image patches with respect to each term of the query, yielding interpretable insights
+into model focus zones. As epitomized in Figure 3 (right), we observe ColPali exhibits strong OCR
+capabilities as both the words “hourly” and “hours” present a high similarity score with the query
+token < hour>. We also note particular focus on other non-trivial image features such as the x-axis
+representing hours being salient. Other visualization examples are shown in Appendix D.
+
+6  ABLATION STUDY
+
+We run various ablations to better understand the mechanisms at play. By default, result deltas
+reported below refer to nDCG@5 values averaged over all ViDoRe tasks. Detailed results in C.2.
+
+Tradeoffs between model size and the number of image patches. We train a variant of PaliGemma
+with half the number of image patches (512). While we observe a clear performance degradation with
+respects to to the 1024-patch ColPali model (−24.8 nDCG@5), memory usage is much lower. As
+an alternative to PaliGemma, we train Idefics2-8B (Laurenc¸on et al., 2024b), a VLM with a similar
+architecture and based on a Mistral-7B (Jiang et al., 2023) language backbone and a SigLIP vision
+encoder paired with a perceiver resampler. The most notable differences with PaliGemma lie in the
+size of the language model (2B and 7B resp.) and the number of image patches (between 512 and
+2048 for PaliGemma, and 64 post-resampling for Idefics214). Our results suggest better language
+models enable more efficient representations of image embeddings - ColIdefics2 with 64 patches
+largely outperforms out ColPali with 512 patches (+20.1 nDCG@5). However ColIdefics2 (64)
+remains less accurate than ColPali (1024) (−4.7 nDCG@5) while being about twice as slow in terms
+of training and inference latency. These results suggest there are tradeoffs between performance (R1),
+latencies during online querying (R2) and offline indexation phases (R3), and index memory size.
+
+Unfreezing the vision component. We train a ColPali variant by also backpropagating through and
+updating the vision encoder and the projection layer. This leads to a slight performance degradation
+(−0.7 nDCG@5). These conclusions may change with larger scales of training data.
+
+Impact of “query augmentation” tokens. In ColBERT, special tokens are concatenated to the input
+query to serve as soft query augmentation buffers. Training without these tokens, we observe no
+significant performance difference in the English benchmarks. However, performance on the French
+tasks seems to improve (+9.8 nDCG@G on Shift, +6.3 nDCG@5 on TabFQuAD, Table 7).
+
+Impact of the Pairwise CE loss. Training with an in-batch negative contrastive loss, instead of
+the pairwise CE loss that only considers the hardest negative sample, leads to a slight performance
+degradation (−1.6 nDCG@5) on the aggregated benchmark.
+
+   14With the option of adding 4 sub-image crops of 64 tokens each to the sequence, for a total of 320 tokens
+
+
+                                       9

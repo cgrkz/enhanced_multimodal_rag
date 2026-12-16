@@ -1,0 +1,99 @@
+x
+Center of Gravity (CG)...............................................3-8
+Mean Aerodynamic Chord (MAC).............................3-8
+Chapter 4
+Light Sport Aircraft Weight and Balance 
+Control..................................................................4-1
+Introduction....................................................................4-1
+LSA Definition of Term ............................................4-2
+Weight and Balance........................................................4-3
+WSC Aircraft..............................................................4-3
+Powered Parachutes....................................................4-4
+Weight and Balance Computations (Amateur-Built 
+Aircraft)..........................................................................4-4
+Chapter 5
+Single-Engine Aircraft Weight and Balance 
+Computations.......................................................5-1
+Introduction....................................................................5-1
+Determining the Loaded Weight and CG.......................5-2
+Manual Computational Method..................................5-2
+Loading Graph Method...............................................5-4
+Moment Indexes......................................................5-4
+Loading Graph.........................................................5-4
+Compute Weight and Balance Using the 
+Loading Graph.........................................................5-4
+Chapter 6
+Multiengine Aircraft Weight and Balance 
+Computations.......................................................6-1
+Introduction....................................................................6-1
+Determine the Loaded CG..............................................6-2
+Chart Method Using Weight, Arm, and Moments......6-2
+Determining the CG in Percentage of Mean 
+Aerodynamic Chord (MAC).......................................6-3
+The Chart Method Using Weight and 
+Moment Indexes..........................................................6-3
+Chapter 7
+Center of Gravity Change After a 
+Repair or Alteration..............................................7-1
+Introduction....................................................................7-1
+Equipment List...............................................................7-2
+Major Alteration and Repair...........................................7-3
+Weight and Balance Revision Record............................7-3
+Weight Changes Caused by a Repair or Alteration........7-5
+Computations Using Weight, Arm, and Moment.......7-5
+Computations Using Weight and Moment Indexes....7-5
+Determining the CG in Percentage of Mean 
+Aerodynamic Chord (Percent MAC)..........................7-6
+Empty Weight CG (EWCG) Range...............................7-6
+Adverse-Load CG Checks..............................................7-6
+Forward Adverse-Load CG Check.............................7-7
+Aft Adverse-Load CG Check......................................7-7
+Ballast.............................................................................7-7
+Temporary Ballast.......................................................7-8
+Temporary Ballast Formula........................................7-8
+Permanent Ballast.......................................................7-8
+Chapter 8
+Weight and Balance Control—Helicopter..........8-1
+Introduction....................................................................8-1
+Determining the Loaded CG of a Helicopter.................8-3
+Effects of Offloading Passengers and Using Fue ..........8-3
+Chapter 9
+Weight and Balance Control—Commuter 
+Category and Large Aircraft................................9-1
+Introduction....................................................................9-1
+Establishing the Initial Weight of an Aircraft ...............9-2
+Determining the Empty Weight and Empty Weight 
+CG (EWCG)...................................................................9-2
+Documenting Changes to an Aircraft’s Weight and 
+Balance ..........................................................................9-3
+Determining the Loaded CG of the Airplane in 
+Percent MAC..................................................................9-3
+Operational Empty Weight (OEW)................................9-5
+Reestablishing the OEW.............................................9-5
+Fleet Operating Empty Weights (FOEW) ..................9-5
+Onboard Aircraft Weighing System...........................9-5
+Determining the Correct Stabilizer Trim Setting........9-6
+Determining CG Changes Caused by Modifying the 
+Cargo..............................................................................9-6
+Effects of Loading or Offloading Cargo ....................9-6
+Effects of Shifting Cargo From One Hold to 
+Another.......................................................................9-8
+Determining Cargo Pallet Loads and Floor 
+Loading Limits............................................................9-9
+Determining the Maximum Amount of Payload 
+That Can Be Carried.................................................9-10
+Determining the Landing Weight.............................9-10
+Determining Fuel Dump Time in Minutes................9-12
+Weight and Balance of Commuter Category 
+Airplanes...................................................................9-12
+Determining the Loaded Weight and CG.................9-12
+Determining the Changes in CG When Passengers 
+Are Shifted................................................................9-16
+Determining Changes in Weight and CG When 
+the Aircraft Is Operated in Its Cargo 
+Configuratio ............................................................9-18
+Determining the CG Shift When Cargo Is Moved 
+From One Section to Another...................................9-18
+Determining the CG Shift When Cargo Is Added 
+or Removed...............................................................9-18
+Determining Which Limits Are Exceeded................9-18

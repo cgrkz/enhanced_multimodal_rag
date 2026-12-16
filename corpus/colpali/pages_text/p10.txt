@@ -1,0 +1,71 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+Adapting models to new tasks. Contrary to more complex multi-step retrieval pipelines, ColPali
+can be trained end-to-end, directly optimizing the downstream retrieval task which greatly facilitates
+fine-tuning to boost performance on specialized domains, multilingual retrieval, or specific visual
+elements the model struggles with. To demonstrate, we add 1552 samples representing French tables
+and associated queries to the training set. This represents the only French data in the training set,
+with all other examples being kept unchanged. We see clear nDCG@5 improvements (+2.6) and
+even starker Recall@1 gains (+5) on the TabFQuAD benchmark, with no performance degradation
+on the rest of the benchmark tasks (+0.4 nDCG@5 overall).
+
+Better VLMs lead to better visual retrievers. As improved VLMs are released, it is interesting to
+observe if improved performances on generative tasks translate once these models are adapted for
+image retrieval tasks through ColPali training strategies. We train the recently released Qwen2-VL 2B
+(Wang et al., 2024b), a SOTA 2 billion parameter generative VLM, with the same data and training
+strategy, obtaining ColQwen2-VL. To approximately match ColPali’s memory requirements, we limit
+the number of image patches to 768, slightly less than ColPali’s 1024 patches. We observe clear
+performance improvements of +5.3 nDCG@5 values over ColPali showcasing clear performance
+correlations between generative benchmarks performance and retrieving metrics.
+
+Out-of-domain generalization. Some of the datasets in the ViDoRe benchmark have train sets,
+which we have integrated within the ColPali train set (eg. academic tasks). This is standard in
+embedding models (Wang et al., 2024a; Lee et al., 2024), and while ColPali also exhibits strong
+performance on tasks in which this is not the case (French data is never seen by the model during
+training for instance), it remains interesting to evaluate model performance when training is done on
+a fully disjoint data distribution. We train a ColPali variant solely using the recent DocMatix dataset
+(Laurenc¸on et al., 2024a), a large scale, synthetically annotated visual document question answering
+dataset, which we subsample to obtain a comparably-sized train set. Results on ViDoRe show the
+performance drop is minor (−2.2 nDCG@5), still outperforming the closest baseline method by over
+12 points. These results showcase ColPali generalizes well outside of its training distribution, and
+demonstrate that our results are not unreasonably boosted with respect to baselines (BGE-M3) that
+cannot be fine-tuned on the same data15
+
+
+7  CONCLUSIONS
+
+
+In this work, we introduced the Visual Document Retrieval Benchmark (ViDoRe), which evaluates
+document retrieval systems in realistic settings involving visually complex documents. We demon-
+strated that current retrieval pipelines and contrastive vision-language models struggle to efficiently
+exploit visual information embedded in documents, leading to suboptimal performance. To address
+this, we presented ColPali, a novel retrieval method that leverages Vision-Language Models to
+create high-quality, multi-vector embeddings purely from visual document features. ColPali largely
+outperforms the best existing document retrieval methods while enabling faster corpus indexing times
+and maintaining low querying latencies, thus circumventing many pain points of modern document
+retrieval applications. We hope to drive industrial adoption, and to encourage future work by publicly
+releasing the ViDoRe benchmark, the data, the codebase, and all models and baselines from our work.
+
+Future Work. Beyond performance improvements that could be obtained through better data,
+backbone models or training strategies, our vision at term is to combine visual retrieval systems
+and visually grounded query answering to create end-to-end RAG systems that purely function
+from image features. This idea is supported by concurrent work (Ma et al., 2024) showcasing the
+strong promises of VLMs for visual QA, and may eventually become a new industrial standard for
+document processing. In this line of work, reliability is key, and confidence estimation techniques for
+Information Retrieval methods could become central to implement abstention mechanisms (Gisserot-
+Boukhlef et al., 2024), and are particularly interesting given the information rich multi-vector scoring
+mechanisms of late interaction systems. Expanding benchmarking efforts to cover more languages,
+modalities, and tasks is also a crucial future research direction (Jiang et al., 2024).
+
+
+   15To train with data resembling the one BGE-M3 models would see at inference time would require running
+complex extraction pipelines for the more than 100K documents in the training set, notably relying on external
+proprietary captioning models which is both too costly and lengthy. This is not needed to train vision-based
+models.
+
+
+                                       10

@@ -1,0 +1,11 @@
+2-1
+Introduction
+Weight and balance in aircraft is based on the law of the lever. 
+This chapter discusses the application of the law of the lever 
+and its applications relative to locating the balance point of a 
+beam or lever on which various weights are located or shifted. 
+The chapter also discusses the documentation pertaining to 
+weight and balance that is furnished by the Federal Aviation 
+Administration (FAA) and aircraft manufacturers.
+Weight and Balance Theory
+Chapter 2

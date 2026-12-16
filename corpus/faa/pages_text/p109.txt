@@ -1,0 +1,42 @@
+G-5
+Static load. The load imposed on an aircraft structure due 
+to the weight of the aircraft and its contents.
+Station. (GAMA) A location along the airplane fuselage 
+usually given in terms of distance from the reference datum.
+Strain sensor. A device that converts a physical phenomenon 
+into an electrical signal. Strain sensors in a wheel axle sense 
+the magnitude of the force the axle deflects and create an 
+electrical signal that is proportional to the force that caused 
+the deflection
+Structural station. A location in the aircraft, such as a 
+bulkhead, that is identifi d by a number designating its 
+distance in inches or percent MAC from the datum. The 
+datum is, therefore, identified as station zero. The stations 
+and arms are identical. An item located at station +50 would 
+have an arm of 50 inches.
+Takeoff weight. The weight of an aircraft just before 
+beginning the takeoff roll. It is the ramp weight minus the 
+weight of the fuel burned during start and taxi.
+Tare weight. The weight of any chocks or devices that are 
+used to hold an aircraft on the scales when it is weighed. The 
+tare weight must be subtracted from the scale reading to get 
+the net weight of the aircraft.
+TEMAC. Trailing edge of the mean aerodynamic chord.
+Type certificate data sheets (TCDS). The official 
+specifications issued by the FAA for an aircraft, engine, or 
+propeller.
+Undrainable oil. The oil that does not drain from an engine 
+lubricating system when the aircraft is in the normal ground 
+attitude and the drain valve is left open. The weight of the 
+undrainable oil is part of the empty weight of the aircraft.
+Unusable fuel. (GAMA) The fuel remaining after a test has 
+been completed in accordance with governmental regulations.
+Usable fuel. (GAMA) The fuel available for fl ght planning.
+Useful load. (GAMA) The difference between takeoff 
+weight, or ramp weight if applicable, and basic empty weight.
+Utility category. A category of aircraft certificatedunder 14 
+CFR part 23 and CAR part 3 that permits limited acrobatic 
+maneuvers but restricts the weight and the CG range.
+Wing chord. A straight line distance across a wing from 
+leading edge to trailing edge.
+Zero fuel weight. The weight of an aircraft without fuel.

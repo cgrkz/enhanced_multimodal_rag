@@ -1,0 +1,79 @@
+9-9
+Figure 9-25. Determining the new CG, moved aft 10.36 inches.
+New CG = Old CG ±   CG
+= 11.33 index arm
+= 0.97 + 10.36
+Figure 9-26. The change in the CG in percent MAC.
+New CG % MAC = Old CG ±   CG
+= 29.82% MAC
+= 22.5% + 7.32%
+Figure 9-27. The new CG in percent MAC.
+(           )
+CG % MAC =                             × 100
+CG inches
+MAC
+(       )
+=                    × 100
+10.36
+141.5
+= 7.32% MAC
+Figure 9-28. Determining pallet area in square feet.
+Area (sq. ft.) =                                                          
+Length (inches) × Width (inches)
+144 square inches/square foot
+= 48.5 × 33.5
+144
+= 1,624.7
+144
+= 11.28 square feet
+Since the weight was shifted aft, the CG moved aft, and the 
+CG change is positive. If the shift were forward, the CG 
+change would be negative. Before the cargo was shifted, 
+the CG was located at 0.97 index arm, which is 22.5 percent 
+MAC. The CG moved aft 10.36 inches, and the new CG is 
+shown using the formula in Figure 9-25.
+The change in the CG in percent MAC is determined by using 
+the formula in Figure 9-26.
+The new CG in percent MAC is the sum of the old CG plus 
+the change in CG. [Figure 9-27]
+Notice that the new CG is in the same location whether the 
+distances are measured from the datum or from the index 
+point.
+Determining Cargo Pallet Loads and Floor 
+Loading Limits
+Each cargo hold has a structural floor loading limit based on 
+the weight of the load and the area over which this weight is 
+distributed. To determine the maximum weight of a loaded 
+cargo pallet that can be carried in a cargo hold, divide its total 
+weight, which includes the weight of the empty pallet and 
+its tie down devices, by its area in square feet. This load per 
+square foot must be equal to or less than the floor load limit.
+In this example, determine the maximum load that can be 
+placed on this pallet without exceeding the floorloading limit.
+Pallet dimensions..........................................36 by 48 in
+Empty pallet weight................................................47 lb
+Tie down devices.....................................................33 lb
+Floor load limit.............................169 lb per square foot
+The pallet has an area of 36 inches (3 feet) by 48 inches 
+(4 feet), which equals 12 square feet, and the floor has a 
+load limit of 169 pounds per square foot. Therefore, the total 
+weight of the loaded pallet can be 169 × 12 = 2,028 pounds. 
+Subtracting the weight of the pallet and the tie down devices 
+gives an allowable load of 1,948 pounds (2,028 – [47 + 33]).
+Determine the floor loading limit that is needed to carry a 
+loaded cargo pallet having the following dimensions and 
+weights:
+Pallet dimensions ...................................48.5 by 33.5 in
+Pallet weight ...........................................................44 lb
+Tiedown devices .....................................................27 lb
+Cargo weight .....................................................786.5 lb
+First, determine the number of square feet of pallet area as 
+shown in Figure 9-28.
+Then, determine the total weight of the loaded pallet:
+Pallet.....................................................................44.0 lb
+Tiedown devices ..................................................27.0 lb
+Cargo..................................................................786.5 lb
+Total...................................................................857.5 lb
+Determine the load imposed on the floorby the loaded pallet. 
+[Figure 9-29] The floor must have a minimum loading limit 
+of 76 pounds per square foot.

@@ -1,0 +1,40 @@
+B-1
+Station 0 Station 50
+Station 0
+Station 70
+10 lb
+MAC
+(+)
+Arm
+(–)
+Arm
+(+)
+Arm
+(+) Arm
+70"
+TEMAC
+LEMAC
+Aft limit
+Forward limit
+Datum
+ation 50
+MAC
+TEM
+LEM
+CG
+CG
+range
+(–)
+A
+(+)
+A
+Aft lim
+Forward
+Multiengine aircraft
+Single-engine aircraft
+Datum
+Datum
+Weight
+Moment = 700 lb–in 
+Appendix B
+Key Weight and Balance Locations on an Aircraft

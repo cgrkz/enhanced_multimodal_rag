@@ -1,0 +1,72 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+Ruochen Zhao, Hailin Chen, Weishi Wang, Fangkai Jiao, Xuan Long Do, Chengwei Qin, Bosheng
+  Ding, Xiaobao Guo, Minzhi Li, Xingxuan Li, and Shafiq Joty. Retrieving Multimodal Informa-
+   tion for Augmented Generation: A Survey, 2023. URL https://arxiv.org/abs/2303.10868.
+  Version Number: 3.
+
+Fengbin Zhu, Wenqiang Lei, Fuli Feng, Chao Wang, Haozhou Zhang, and Tat-Seng Chua. Towards
+  Complex Document Understanding By Discrete Reasoning. 2022. doi: 10.48550/ARXIV.2207.
+  11871. URL https://arxiv.org/abs/2207.11871. Publisher: arXiv Version Number: 3.
+
+
+A  BENCHMARK DATASETS
+
+A.1  ACADEMIC DATASETS
+
+DocVQA (Mathew et al., 2020) includes collected images from the UCSF Industry Documents
+Library. Questions and answers were manually annotated.
+
+InfoVQA (Mathew et al., 2021) includes infographics collected from the Internet using the search
+query “infographics”. Questions and answers were manually annotated.
+
+TAT-DQA (Zhu et al., 2022) is a large-scale Document VQA dataset that was constructed from
+publicly available real-world financial reports. It focuses on rich tabular and textual content requiring
+numerical reasoning. Questions and answers were manually annotated by human experts in finance.
+
+arXivQA (Li et al., 2024) is a VQA dataset based on figures extracted from arXiv publications. The
+questions were generated synthetically using GPT-4 Vision.
+
+TabFQuAD (Table French Question Answering Dataset) is designed to evaluate TableQA models
+in realistic industry settings. We create additional queries to augment the existing human-annotated
+ones using the same method described in subsection A.2.
+
+
+A.2  PRACTICAL DATASETS
+
+Methodology. Creating a relevant retrieval dataset close to real use cases is a major challenge as
+the dataset needs to be both sufficiently large for effective fine-tuning and sufficiently diverse to
+cover a broad range of modalities (full text, tables, charts, ...), domains (industry, healthcare, ...),
+and query-document interactions (extractive questions, open-ended questions, ...). Our approach to
+building this dataset involves several steps: (1) we use a web crawler to collect publicly available
+documents on various themes and sources, (2) we convert these PDFs into a series of images, one per
+page, and (3) we generate queries related to each image using a VLM.
+
+Web-Crawler. We implemented a web crawler to efficiently collect large volumes of documents
+related to a given topic. The crawler is seeded with a user-defined query (e.g. “artificial intelligence”)
+and then uses GPT-3.5 Turbo to brainstorm related topics and subtopics. This query augmentation
+strategy aims at both broadening and deepening the search. GPT-3.5 Turbo is further used to generate
+diverse search queries from each subtopic. This query set is then consumed by a pool of parallel
+workers whose job is to fetch the associated most relevant documents. We use SerpAPI17 along with
+a filetype filter (PDF documents only) to programmatically scrape Google Search rankings. Each
+file is hashed and stored in a Bloom filter (Bloom, 1970) shared among workers to avoid duplicate
+documents in the final corpus. Unique scraped files are downloaded, and inserted into a SQLite
+database along with additional metadata.
+
+Datamix. Using the web crawler, we collected approximately 100 documents for each of the following
+four seeds: “energy”, “government reports”, “healthcare industry”, and “artificial intelligence”.
+These seeds were meticulously hand-picked to align with real-use cases for retrieval models and
+visually rich pages. We also removed all documents containing any private information.
+
+Query Generation. To increase the efficiency of our query generation scheme and to limit API calls,
+we generate at most 3 questions per image. From all the documents collected, we randomly sample
+10,000 images per theme and call Claude-3 Sonnet with the following prompt:
+
+  17https://serpapi.com/
+
+
+                                       16

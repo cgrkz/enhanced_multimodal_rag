@@ -1,0 +1,21 @@
+{"id": "c01", "answer_chunks": [13, 34], "chars": [7580, 2171], "rank_query_prompt": 1, "rank_passage_prompt": 3}
+{"id": "c02", "answer_chunks": [], "chars": [], "rank_query_prompt": null, "rank_passage_prompt": null}
+{"id": "c03", "answer_chunks": [], "chars": [], "rank_query_prompt": null, "rank_passage_prompt": null}
+{"id": "c04", "answer_chunks": [33], "chars": [6991], "rank_query_prompt": 18, "rank_passage_prompt": 15}
+{"id": "c05", "answer_chunks": [30], "chars": [1870], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c06", "answer_chunks": [30], "chars": [1870], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c07", "answer_chunks": [12], "chars": [1979], "rank_query_prompt": 10, "rank_passage_prompt": 11}
+{"id": "c08", "answer_chunks": [12], "chars": [1979], "rank_query_prompt": 5, "rank_passage_prompt": 10}
+{"id": "c09", "answer_chunks": [15, 29], "chars": [3999, 1299], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c10", "answer_chunks": [15], "chars": [3999], "rank_query_prompt": 1, "rank_passage_prompt": 2}
+{"id": "c11", "answer_chunks": [12], "chars": [1979], "rank_query_prompt": 7, "rank_passage_prompt": 15}
+{"id": "c12", "answer_chunks": [17], "chars": [5288], "rank_query_prompt": 2, "rank_passage_prompt": 3}
+{"id": "c13", "answer_chunks": [17], "chars": [5288], "rank_query_prompt": 3, "rank_passage_prompt": 3}
+{"id": "c14", "answer_chunks": [8], "chars": [4577], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c15", "answer_chunks": [8, 9, 12, 21, 24, 31], "chars": [4577, 3816, 1979, 22379, 4844, 8452], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c16", "answer_chunks": [11, 15], "chars": [2612, 3999], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c17", "answer_chunks": [17], "chars": [5288], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c18", "answer_chunks": [16, 24, 31], "chars": [638, 4844, 8452], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c20", "answer_chunks": [29], "chars": [1299], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c21", "answer_chunks": [15], "chars": [3999], "rank_query_prompt": 1, "rank_passage_prompt": 1}
+{"id": "c22", "answer_chunks": [], "chars": [], "rank_query_prompt": null, "rank_passage_prompt": null}

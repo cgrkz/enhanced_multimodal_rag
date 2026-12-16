@@ -1,0 +1,73 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+  Zhitao Gong, Tris Warkentin, Ludovic Peran, Minh Giang, Cl´ement Farabet, Oriol Vinyals, Jeff
+  Dean, Koray Kavukcuoglu, Demis Hassabis, Zoubin Ghahramani, Douglas Eck, Joelle Barral,
+  Fernando Pereira, Eli Collins, Armand Joulin, Noah Fiedel, Evan Senter, Alek Andreev, and
+  Kathleen Kenealy. Gemma: Open Models Based on Gemini Research and Technology, 2024. URL
+  https://arxiv.org/abs/2403.08295. Version Number: 4.
+
+Hippolyte Gisserot-Boukhlef, Manuel Faysse, Emmanuel Malherbe, C´eline Hudelot, and Pierre
+  Colombo. Towards trustworthy reranking: A simple yet effective abstention mechanism, 2024.
+  URL https://arxiv.org/abs/2402.12997.
+
+Edward J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang,
+  and Weizhu Chen. LoRA: Low-Rank Adaptation of Large Language Models. 2021. doi: 10.48550/
+  ARXIV.2106.09685. URL https://arxiv.org/abs/2106.09685.  Publisher: arXiv Version
+  Number: 2.
+
+Yupan Huang, Tengchao Lv, Lei Cui, Yutong Lu, and Furu Wei. LayoutLMv3: Pre-training for
+  Document AI with Unified Text and Image Masking. 2022. doi: 10.48550/ARXIV.2204.08387.
+  URL https://arxiv.org/abs/2204.08387. Publisher: arXiv Version Number: 3.
+
+Albert Q. Jiang, Alexandre Sablayrolles, Arthur Mensch, Chris Bamford, Devendra Singh Chaplot,
+  Diego de las Casas, Florian Bressand, Gianna Lengyel, Guillaume Lample, Lucile Saulnier,
+   L´elio Renard Lavaud, Marie-Anne Lachaux, Pierre Stock, Teven Le Scao, Thibaut Lavril, Thomas
+  Wang, Timoth´ee Lacroix, and William El Sayed. Mistral 7B. 2023. doi: 10.48550/ARXIV.2310.
+  06825. URL https://arxiv.org/abs/2310.06825. Publisher: arXiv Version Number: 1.
+
+Ziyan Jiang, Rui Meng, Xinyi Yang, Semih Yavuz, Yingbo Zhou, and Wenhu Chen. Vlm2vec:
+  Training vision-language models for massive multimodal embedding tasks, 2024. URL https:
+  //arxiv.org/abs/2410.05160.
+
+Vladimir Karpukhin, Barlas O˘guz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi
+  Chen, and Wen-tau Yih. Dense Passage Retrieval for Open-Domain Question Answering, 2020.
+  URL https://arxiv.org/abs/2004.04906. Version Number: 3.
+
+Omar Khattab and Matei Zaharia. ColBERT: Efficient and Effective Passage Search via Con-
+  textualized Late Interaction over BERT.  2020.  doi: 10.48550/ARXIV.2004.12832. URL
+  https://arxiv.org/abs/2004.12832.
+
+Geewook Kim, Teakgyu Hong, Moonbin Yim, Jeongyeon Nam, Jinyoung Park, Jinyeong Yim,
+  Wonseok Hwang, Sangdoo Yun, Dongyoon Han, and Seunghyun Park. OCR-free Document Un-
+  derstanding Transformer, 2021. URL https://arxiv.org/abs/2111.15664. Version Number:
+   5.
+
+Andreas Koukounas, Georgios Mastrapas, Michael G¨unther, Bo Wang, Scott Martens, Isabelle Mohr,
+  Saba Sturua, Mohammad Kalim Akram, Joan Fontanals Mart´ınez, Saahil Ognawala, Susana
+  Guzman, Maximilian Werk, Nan Wang, and Han Xiao. Jina CLIP: Your CLIP Model Is Also Your
+  Text Retriever, 2024. URL https://arxiv.org/abs/2405.20204. Version Number: 1.
+
+Hugo Laurenc¸on, Andr´es Marafioti, Victor Sanh, and L´eo Tronchon. Building and better understand-
+  ing vision-language models: insights and future directions., 2024a.
+
+Hugo Laurenc¸on, L´eo Tronchon, Matthieu Cord, and Victor Sanh. What matters when building vision-
+  language models?, May 2024b. URL http://arxiv.org/abs/2405.02246. arXiv:2405.02246
+   [cs].
+
+Chankyu Lee, Rajarshi Roy, Mengyao Xu, Jonathan Raiman, Mohammad Shoeybi, Bryan Catanzaro,
+  and Wei Ping. Nv-embed: Improved techniques for training llms as generalist embedding models,
+  2024. URL https://arxiv.org/abs/2405.17428.
+
+Jinhyuk Lee, Zhuyun Dai, Sai Meher Karthik Duddu, Tao Lei, Iftekhar Naim, Ming-Wei Chang, and
+  Vincent Y. Zhao. Rethinking the Role of Token Retrieval in Multi-Vector Retrieval, 2023. URL
+  https://arxiv.org/abs/2304.01982. Version Number: 3.
+
+Lei Li, Yuqi Wang, Runxin Xu, Peiyi Wang, Xiachong Feng, Lingpeng Kong, and Qi Liu. Multimodal
+   arxiv: A dataset for improving scientific comprehension of large vision-language models, 2024.
+
+
+                                       13

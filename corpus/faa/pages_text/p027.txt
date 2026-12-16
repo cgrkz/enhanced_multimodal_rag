@@ -1,0 +1,108 @@
+2-7
+Figure 2-15. Sample excerpt from TCDS A00009CH.
+Page No. 
+1 
+2 
+3 
+4 
+5 
+6 
+7 
+Rev. No. 
+11 
+12 
+12 
+14 
+14 
+16 
+16 
+DEPARTMENT OF TRANSPORTATION
+FEDERAL AVIATION ADMINISTRATION 
+A00009CH
+Revision 16 
+Cirrus Design Corporation 
+SR20
+SR22
+April 22, 2009 
+TYPE CERTIFICATE DATA SHEET NO. A00009CH
+This data sheet, which is part of Type Certificate No. A00009CH, prescribes conditions and limitations under which the product 
+for the which type certificate was issued meets the airworthiness requirements of the Federal Aviation Regulations. 
+Type Certificate Holder: 
+Cirrus Design Corporation  
+ 
+4515 Taylor Circle  
+ 
+Duluth, MN 55811 
+I - Model SR20, (Normal Category), Approved October 23, 1998
+ 
+Engine 
+Teledyne Continental IO-360-ES, Type Certificate Data Sheet (TCDS) E1CE 
+ 
+Fuel 
+100/100LL minimum grade aviation gasoline 
+ 
+Engine Limits 
+Maximum Take-off 
+2700 RPM (200 hp) 
+ 
+ 
+Maximum Continuous Power 
+2700 RPM (200 hp) 
+ 
+Propeller and  
+ 
+ 
+Propeller limits 
+1. Hartzell Propeller Inc. P/N BHC-J2YF-1BF/F7694 
+ 
+TCDS P37EA 
+ 
+Maximum Diameter: 76 inches 
+ 
+Minimum Diameter: 73 inches 
+ 
+Number of Blades: 2 
+ 
+Low Pitch: 14.6°+/-0.5° 
+ 
+High Pitch: 35.0°+/-1.0° 
+ 
+Not to be operated above 24 inches of manifold pressure between 1900 and 2200 RPM. 
+ 
+Spinner: Hartzell P/N A-2295(P) NOTE: Spinner may be painted or polished. 
+ 
+2. Hartzell Propeller Inc. P/N PHC-J3YF-1MF/F7392-1 
+ 
+TCDS P36EA 
+ 
+Maximum Diameter: 74 inches 
+ 
+Minimum Diameter: 72 inches 
+ 
+Number of Blades: 3 
+ 
+Low Pitch: 14.1°+/-0.5° 
+ 
+High Pitch: 35.0°+/-1.0° 
+ 
+No operating limitations to 2800 RPM 
+ 
+Spinner: Hartzell P/N A-2295-1P 
+ 
+3. Hartzell Propeller Inc. P/N PHC-J3YF-1RF/F7392-1 
+ 
+TCDS P36EA 
+ 
+Maximum Diameter: 74 inches 
+ 
+Minimum Diameter: 72 inches 
+ 
+Number of Blades: 3 
+ 
+Low Pitch: 13.9°+/-0.5° 
+ 
+High Pitch: 35.0°+/-1.0° 
+ 
+No operating limitations to 2800 RPM 
+ 
+Spinner: Hartzell P/N A-2295-1(P) NOTE: Spinner may be painted or polished. 

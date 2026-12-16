@@ -1,0 +1,97 @@
+10-4
+Typical Weight and Balance Problems
+A hand-held electronic calculator like the one in Figure 10-5 
+is a valuable tool for solving weight and balance problems. It 
+can be used for a variety of problems and has a high degree 
+of accuracy. The examples given here are solved with a 
+calculator using only the (×),(÷),(+),( – ), and (+/–) functions. 
+If other functions are available on your calculator, some of 
+the steps may be simplified
+Determining CG in Inches From the Datum
+This type of problem is solved by firs determining the 
+location of the CG in inches from the main wheel weighing 
+points, then measuring this location in inches from the datum. 
+There are four types of problems involving the location of 
+the CG relative to the datum.
+Nosewheel Airplane With Datum Ahead of the 
+Main Wheels
+The datum (D) is 128 inches ahead of the main wheel 
+weighing points; the weight of the nosewheel (F) is 340 
+pounds, and the distance between main wheels and nosewheel 
+(L) is 78 inches. The total weight (W) of the airplane is 2,006 
+pounds. Refer to Figure 3-5 on page 3-5.
+Use this formula:
+CG = D –    F ×  L
+	
+        W  
+1. 	 Determine the CG in inches from the main wheel:
+	
+(340)(×)(78)(÷)(2006)(=) 13.2
+2. 	 Determine the CG in inches form the datum:
+	
+(128)(–)(13.2)(=) 114.8
+	
+The CG is 114.8 inches behind the datum.
+Nosewheel Airplane With Datum Behind the Main 
+Wheels
+The datum (D) is 75 inches behind the main wheel weighing 
+points, the weight of the nosewheel (F) is 340 pounds, and 
+the distance between main wheels and nosewheel (L) is 78 
+inches. The total weight (W) of the airplane is 2,006 pounds. 
+Refer to Figure 3-6 on page 3-5.
+Use this formula:
+CG = –   D +  F ×  L
+	
+            W   
+1. 	 Determine the CG in inches from the main wheels:
+	
+(340)(×)(78)(÷)(2006)(=) 13.2
+2. 	 Determine the CG in inches from the datum:
+	
+(75)(+)(13.2)(=) 88.2
+	
+The minus sign before the parenthesis in the formula 
+means the answer is negative. The CG is 88.2 inches 
+ahead of the datum (–88.2).
+Tailwheel Airplane With Datum Ahead of the Main 
+Wheels
+The datum (D) is 7.5 inches ahead of the main wheel 
+weighing points, the weight of the tailwheel (R) is 67 pounds, 
+and the distance between main wheels and tailwheel (L) is 
+222 inches. The total weight (W) of the airplane is 1,218 
+pounds. Refer to Figure 3-7 on page 3-6.
+Use this formula:
+CG =   D +  R ×  L
+	
+         W   
+1. 	 Determine the CG in inches from the main wheels.
+	
+(67)(×)(222)(÷)(1218)(=) 12.2
+2. 	 Determine the CG in inches from the datum:
+	
+(7.5)(+)(12.2)(=) 19.7
+	
+The CG is 19.7 inches behind the datum.
+Tailwheel Airplane With Datum Behind the Main 
+Wheels
+The datum (D) is 80 inches behind the main wheel weighing 
+points, the weight of the tailwheel (R) is 67 pounds, and the 
+distance between main wheels and tailwheel (L) is 222 inches. 
+The total weight (W) of the airplane is 1,218 pounds. Refer 
+to Figure 3-8 on page 3-6.
+Use this formula:
+CG = –D +     R  ×  L
+	
+            W   
+1. 	 Determine the CG in inches from the main wheels:
+	
+(67)(×)(222)(÷)(1218)(=) 12.2
+2. 	 Determine the CG in inches from the datum:
+	
+(80)(+/–)(+)(12.2)(=) –67.8
+	
+The CG is 67.8 inches ahead of the datum.
+(    )
+(            )
+(      )
+(           )

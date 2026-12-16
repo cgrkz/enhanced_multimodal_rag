@@ -1,0 +1,22 @@
+Published as a conference paper at ICLR 2025
+
+
+
+
+
+Figure 5: Example from the “Government Reports” test set.
+Caption: The image shows a table titled “System of Record” which outlines the different types of
+documents or records maintained across various systems or departments within an organization
+related to project management and construction. The rows list documents like project plans, budgets,
+schedules, contracts, purchase orders, invoices, change requests, bid submissions, drawings, manuals,
+meeting minutes, and reports. The columns indicate the system or department responsible for
+maintaining each record, such as County Servers, Project View, OnBase, CGI Advantage Financial
+System, and Purchasing Department. The table uses ”W” and ”T” markers to denote which system
+or department serves as the primary source (writer) or storage location (trailer) for each type of
+document.
+
+
+
+
+
+                                       20
